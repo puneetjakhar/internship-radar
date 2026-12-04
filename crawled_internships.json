@@ -264,6 +264,17 @@
     "notes": "Dept: Data. Via Greenhouse board."
   },
   {
+    "company": "ING Bank N.V.",
+    "job_title": "BMG Head of Commercial Product Management",
+    "location": "BMG (Amsterdam - Mendes Gans 1)",
+    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
+    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -622,6 +633,18 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Flexport Group B.V.",
+    "job_title": "Senior Product Manager",
+    "location": "Amsterdam, Netherlands",
+    "careers_url": "https://www.flexport.com/careers/jobs/?department=Engineering&location=Amsterdam",
+    "job_url": "https://job-boards.greenhouse.io/flexport/jobs/8442323",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": "2026-12-04",
+    "description": "About Flexport:&nbsp; At Flexport, we believe global trade can move the human race forward. That\u2019s why it\u2019s our mission to make global commerce so easy there will be more of it. We\u2019re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes\u2014from emerging brands to Fortune 500s\u2014use Flexport technology to move more than $19B of merchandise across 112 countries a year.&nbsp; The recent global supply chain crisis has put Flexport center stage as we continue to play a pivotal role in how goods move around the world. We are proud to have the support of the best investors in the game who believe in our mission, solutions and people. Ready to tackle global challenges that impact business, society, and the environment? Come join us. Senior Product Manager, Customs Are you looking for the opportunity to make an immediate impact on a global, trillion dollar industry? If so, then Flexport might be the place for you. Flexport is on a mission to make global trade easier -and more efficient- for everyone. We are revolutionizing an industry that touches every person on Earth, every day. This means solving some of the world\u2019s most complex challenges, while our company grows at a breakneck speed. We are looking for an organized, motivated and detail-oriented Product Manager to lead our Trade Management solutions within the Product Management &amp; Customs Technology team. You will own the roadmap for the products that help our b2b customers and brokers manage global trade: customs entry filing, tariff classification, duty and landed cost visibility, and global trade regulations (such as DPP, CBAM, PGAs, and so on). You will lead projects that help Flexport drive new commercial and growth opportunities. You will work closely with customs brokers, trade compliance experts, engineers and clients to turn regulatory complexity into simple, reliable product experiences. The result is stronger client relationships built on accuracy, transparency and trust.&nbsp; The ideal candidate brings strong business and trade compliance acumen to a complex domain and strives to make the most intelligent and cost efficient products ever built in the industry. As Product Manager, you will drive alignment across a complex landscape with Engineering teams, deep dive with our Operations team, and be open to learn from industry veterans. You will have the chance to work on products that are both zero to one and maturing with thousands of clients and critical internal users. You will get a chance to help shape the future of Flexport. You will: Own the product vision for Flexport\u2019s Product Compliance and Trade solutions: modern tooling used by clients to manage product data, supplier data, and regulatory data to secure compliant supply chains Define how Flexport designs the data model: components, materials, suppliers, origin determinations, in a way that is rich enough to support trade compliance and flexibl",
+    "notes": "Dept: Product Management. Via Greenhouse board."
   },
   {
     "company": "Optiver Holding B.V.",
