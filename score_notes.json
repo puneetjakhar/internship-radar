@@ -613,5 +613,205 @@
   "fit": "MBA + domain, limited product experience",
   "gap": "No full product manager experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=68c6dee27832d6f2": {
+  "fit": "some product data analysis relevance",
+  "gap": "no direct PXM/BA experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4473174489": {
+  "fit": "Fits MBA/new grad target perfectly.",
+  "gap": "Target graduation year is 2027, not 2026.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4331347194": {
+  "fit": "Perfect alignment for MBA graduate pivot.",
+  "gap": "none",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498196980": {
+  "fit": "Entry-level title matches candidate's experience profile.",
+  "gap": "Retail/FMCG domain lacks digital/tech product focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/bolcomen/jobs/8932945002": {
+  "fit": "MBA, analytical, some product exposure",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495101409": {
+  "fit": "Aligns with her entry-level career pivot.",
+  "gap": "Physical product focus vs software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488038237": {
+  "fit": "Fits mid-level PM requirements, strong analytical background.",
+  "gap": "No specific product experience; likely needs more.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496943717": {
+  "fit": "MBA, analytics, domain edge",
+  "gap": "Limited product shipping experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492289737": {
+  "fit": "Matches desired title and Netherlands location",
+  "gap": "Language barrier; potential focus on hardware",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4434495848": {
+  "fit": "Matches 'Product Manager' title aspirations.",
+  "gap": "Likely physical consumer hardware, lacks tech focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492470888": {
+  "fit": "MBA, analytical, product leadership",
+  "gap": "Limited PM experience, domain mismatch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491193243": {
+  "fit": "Digital product management title fits target.",
+  "gap": "Requires Dutch language fluency for municipal work.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4440004973": {
+  "fit": "MBA, supply‑chain domain, Netherlands",
+  "gap": "Limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488532455": {
+  "fit": "Digital product focus aligns with candidate goals.",
+  "gap": "Lack of full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489586409": {
+  "fit": "Title matches career goal and target location",
+  "gap": "No description implies unknown seniority or industry",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4238787922": {
+  "fit": "Strong operational background, relevant domain for scale.",
+  "gap": "Requires more proven digital PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494181084": {
+  "fit": "Mobility/maps domain, MBA, analytical background",
+  "gap": "Lacks senior PM experience, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495799156": {
+  "fit": "Strong transferable skills, educational background matches.",
+  "gap": "Lacks sufficient years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490314694": {
+  "fit": "Strong academic background and analytical potential.",
+  "gap": "Lacks the required years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488216492": {
+  "fit": "Matches PM title, location, and seniority band.",
+  "gap": "Role title suggests sales or marketing focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497706725": {
+  "fit": "domain mismatch",
+  "gap": "seniority too high",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482750858": {
+  "fit": "Strong academic background and analytical capacity.",
+  "gap": "Requires deeper platform/technical product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495157319": {
+  "fit": "Matches PM career pivot, strong analytical background",
+  "gap": "No description implies potential technical security focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479002365": {
+  "fit": "MBA, analytical, ops background",
+  "gap": "AI expertise, limited product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4484534322": {
+  "fit": "Matches technical background and location.",
+  "gap": "Requires senior PM experience she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491853863": {
+  "fit": "Product management role in the Netherlands.",
+  "gap": "Requires senior experience she does not possess.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487995809": {
+  "fit": "Domain edge, MBA, analytical",
+  "gap": "Insufficient product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488624981": {
+  "fit": "Tech company in the Netherlands.",
+  "gap": "Extreme seniority mismatch; lacks required PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bf0b4963a38fbcc7": {
+  "fit": "Leverages stakeholder management and product familiarity.",
+  "gap": "Role is marketing/communications, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dbd5079739bd9855": {
+  "fit": "domain mismatch, limited product experience",
+  "gap": "no product leadership, no payments expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=d9da71eda9f440f8": {
+  "fit": "Matches operational/stakeholder management and analytical background.",
+  "gap": "Lacks the required 4+ years PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=eedf7cfc22bfef5b": {
+  "fit": "Strategic, commercial focus fits MBA skill set.",
+  "gap": "Physical goods product management, lacks tech focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6da50a799ccae231": {
+  "fit": "Domain alignment in asset finance.",
+  "gap": "Lacks 10+ years PM/leadership experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=44074bdafbb544ef": {
+  "fit": "domain edge (mobility/maps), MBA, analytical",
+  "gap": "no security TPM experience, no physical security domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7e5ea4daca62948f": {
+  "fit": "Matches operational/stakeholder management and analytical background.",
+  "gap": "Requires hard coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8a2bf620293fc539": {
+  "fit": "domain‑adjacent leadership",
+  "gap": "lacks technical lab experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4297751040": {
+  "fit": "None, outside of company prestige.",
+  "gap": "Significant seniority and domain experience mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6b9c16cf1a1769f7": {
+  "fit": "Strong quantitative, analytical, and stakeholder management skills.",
+  "gap": "Senior role, heavy focus on data modelling.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492616561": {
+  "fit": "Matches desired role, function, and location.",
+  "gap": "Dutch language proficiency likely required for Copaco.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489971042": {
+  "fit": "Entry-level product role, domain relevance",
+  "gap": "Limited product experience, beginner Dutch",
+  "by": "groq gpt-oss-120b"
  }
 }
