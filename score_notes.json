@@ -1,1 +1,37 @@
-{}
+{
+ "https://job-boards.greenhouse.io/adyen/jobs/8281120": {
+  "fit": "Strong stakeholder management and cross-functional operations experience.",
+  "gap": "Requires 5-7 years deep GTM/Revenue Ops expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8411308": {
+  "fit": "Matches data-heavy environment and strategic mindset.",
+  "gap": "Requires deep developer experience and technical maturity.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8396282": {
+  "fit": "Domain alignment with data-heavy scale.",
+  "gap": "Requires 7+ years of specific PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8244728": {
+  "fit": "Strong analytical background; understands complex system foundations.",
+  "gap": "Requires deeper software product/API/platform experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/7862254": {
+  "fit": "Analytical MBA, some fintech exposure",
+  "gap": "Lacks senior PM experience, no fraud domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8281712": {
+  "fit": "very low",
+  "gap": "lacks senior product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8060230": {
+  "fit": "Domain overlap modest (payments/maps)",
+  "gap": "Lacks senior PM experience, banking fintech expertise",
+  "by": "groq gpt-oss-120b"
+ }
+}
