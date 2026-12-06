@@ -413,5 +413,205 @@
   "fit": "Strong domain/ops alignment; product-adjacent business analysis role.",
   "gap": "Needs to frame BA as product experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=864b69409912a01c": {
+  "fit": "analytical tech product background",
+  "gap": "lacks insurance domain expertise",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=733ac58105491461": {
+  "fit": "No alignment; role is far too senior.",
+  "gap": "Requires extensive senior leadership and P&L experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=089aaabb7c24d4be": {
+  "fit": "Operational/Engineering background in industrial infrastructure sectors.",
+  "gap": "Lacks specific HPC/datacenter hardware domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=b4979873fc13292a": {
+  "fit": "Strong operational background aligns with business needs.",
+  "gap": "Requires 8+ years of dedicated PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ebac4568a03ecb40": {
+  "fit": "strong analytical, MBA, stakeholder experience",
+  "gap": "no aerospace background, limited domain, junior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5a47ca3e46adde94": {
+  "fit": "Domain-adjacent startup environment, fits geographic location.",
+  "gap": "Lacks the required 5+ years insurance experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ff8bf1f5230e411e": {
+  "fit": "Strong business analysis and stakeholder management fit.",
+  "gap": "Lack of banking/fintech domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4427758260": {
+  "fit": "MBA, analytical, mobility domain",
+  "gap": "No full-time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497543048": {
+  "fit": "Matches domain; HERE Technologies aligns with TomTom.",
+  "gap": "Senior title requires significant prior PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495271375": {
+  "fit": "maps domain, strong analytical background",
+  "gap": "lacks senior product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4446325005": {
+  "fit": "Strong analytical background and AI interest.",
+  "gap": "Lacks required years of product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498567596": {
+  "fit": "Matches analytical, cross-functional, and operational background.",
+  "gap": "Lacks specific, long-term software product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3d47581c502796f4": {
+  "fit": "Product analyst/strategy alignment",
+  "gap": "Limited full‑cycle product ownership",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497525372": {
+  "fit": "Relevant operational background and Dutch domain context.",
+  "gap": "Lack of full-time software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498128640": {
+  "fit": "MBA, product basics, analytical, limited domain",
+  "gap": "no proven PM track, no Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497631525": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498299835": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "lacks PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497607754": {
+  "fit": "MBA, analytical, maps domain",
+  "gap": "Lacks senior PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496945191": {
+  "fit": "MBA, domain experience, entry-level PM",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=03a719d66219fe9b": {
+  "fit": "some domain relevance (energy, mapping)",
+  "gap": "lacks HPC infrastructure experience, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497844817": {
+  "fit": "MBA, domain energy/mobility relevance",
+  "gap": "Insufficient product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4437822886": {
+  "fit": "MBA, analytical, growth potential",
+  "gap": "Insufficient product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496743803": {
+  "fit": "MBA, domain relevance, product basics",
+  "gap": "No proven PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4462309496": {
+  "fit": "MBA, domain experience, leadership",
+  "gap": "No full product manager track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487916792": {
+  "fit": "analytical background, MBA",
+  "gap": "insufficient product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4458491404": {
+  "fit": "MBA, analytical, product exposure",
+  "gap": "No fintech domain, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495614501": {
+  "fit": "MBA, product club, TomTom internship",
+  "gap": "No full-time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495508406": {
+  "fit": "MBA leadership, analytical background",
+  "gap": "Lacks e-commerce product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495029716": {
+  "fit": "MBA, analytical, mobility/energy domain",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495888422": {
+  "fit": "MBA, analytical, domain relevant",
+  "gap": "No proven product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493837316": {
+  "fit": "Tech AI SaaS, MBA, domain relevance",
+  "gap": "Limited product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493882329": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "Limited Dutch, no PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494907702": {
+  "fit": "MBA, domain energy/maps",
+  "gap": "Lacks full product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495511651": {
+  "fit": "MBA, analytical, product interest",
+  "gap": "no PM experience, marketing tech domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494678218": {
+  "fit": "Mobility/maps domain, MBA background",
+  "gap": "Limited senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486839940": {
+  "fit": "Operations background aligns with chain integration",
+  "gap": "No full-time product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486153531": {
+  "fit": "Analytical MBA background, tech interest",
+  "gap": "Lacks required senior product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490757448": {
+  "fit": "Tech product, MBA background",
+  "gap": "Limited PM experience, beginner Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493440603": {
+  "fit": "MBA, analytical, some product exposure",
+  "gap": "lacks senior PM experience, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492623507": {
+  "fit": "MBA + domain, limited product experience",
+  "gap": "No full product manager experience",
+  "by": "groq gpt-oss-120b"
  }
 }
