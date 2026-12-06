@@ -213,5 +213,205 @@
   "fit": "MBA and analytical background",
   "gap": "No CRM experience, limited Dutch",
   "by": "groq gpt-oss-120b"
+ },
+ "https://careers.marsh.com/global/en/job/R_366366/Oliver-Wyman-Forward-Deployed-Engineer-—-Data-Analytics": {
+  "fit": "domain analytics experience",
+  "gap": "no coding, not product",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://career.sigma.software/vacancy/proxy-product-owner-2/": {
+  "fit": "Relevant technical scope and product management function.",
+  "gap": "AdTech domain mismatch; Proxy PO is execution-heavy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.simple.life/jobs/8788719-senior-product-manager": {
+  "fit": "Strong educational pedigree and analytical background.",
+  "gap": "Lacks required 4-6 years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.simple.life/jobs/8656483-senior-growth-product-manager": {
+  "fit": "Matches potential for growth-oriented strategy role",
+  "gap": "Lacks required 4+ years of product experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/flexport/jobs/8442323": {
+  "fit": "domain alignment, analytical background",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/": {
+  "fit": "Operations background aligns with program management.",
+  "gap": "Role is HR-focused, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.tiqets.work/product-marketing-tech-performance/en": {
+  "fit": "Matches analytical background and product tech focus.",
+  "gap": "Lack of full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/174474": {
+  "fit": "MBA, analytical, stakeholder management",
+  "gap": "No wealth‑tech product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.hellofresh.com/global/en/job/8141268?gh_jid=8141268": {
+  "fit": "Physical product domain aligns with background.",
+  "gap": "Vast seniority gap; she is pre-experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://job-boards.greenhouse.io/axon/jobs/7576369003": {
+  "fit": "High-stakes operations, stakeholder management, and industrial/technical…",
+  "gap": "Too senior; title requires extensive program management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/Lemonade/e2a63789-0120-4986-ba56-82b7dd9b66b7": {
+  "fit": "MBA, analytical background, growth interest",
+  "gap": "9+ years product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.mews.com/en/careers/jobs/4969940101?gh_jid=4969940101": {
+  "fit": "Domain overlap in operations/hospitality tech.",
+  "gap": "Vast seniority gap and lacks engineering leadership.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4d5c2d8a5f3f1ac1": {
+  "fit": "Operational experience and project management transferability.",
+  "gap": "It is FMCG, not tech or software product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/Lemonade/70be3cf8-107a-4352-bdbe-648de1040e33": {
+  "fit": "analytical background, MBA, remote work",
+  "gap": "no insurance product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1a66f3b1a337d98c": {
+  "fit": "MBA, analytical, stakeholder experience",
+  "gap": "No Dutch fluency, no construction domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=1bcf20ea286b74ae": {
+  "fit": "Domain edge limited",
+  "gap": "Lacks Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4a46da91a6f1647a": {
+  "fit": "Strong educational background and analytical skills.",
+  "gap": "Lacks required Dutch mortgage market domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=273868735b0905f2": {
+  "fit": "Matches operational leadership and technical stakeholder management.",
+  "gap": "Actually a delivery/Scrum master role, not product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=928967bfa0a3d58f": {
+  "fit": "strong analytical, stakeholder experience",
+  "gap": "no agritech background, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6344776509c25ce7": {
+  "fit": "Strong match for post-MBA product/journey roles.",
+  "gap": "Dutch language requirement or fluency often expected.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.tiqets.work/senior-product-manager-b2c/en": {
+  "fit": "Strong quantitative background and recent PM internship.",
+  "gap": "Lacks the required years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1c7a1523aae33b4c": {
+  "fit": "Strong domain match in operations-heavy logistics.",
+  "gap": "Lacks dedicated software PM track record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=af849c12b4dcf587": {
+  "fit": "Logistics domain, analytical background",
+  "gap": "Limited direct BA experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=99e25fe1edd40380": {
+  "fit": "Strong operational and stakeholder management experience.",
+  "gap": "Heavy Salesforce admin/configuration focus, not true PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1f11d5a8dd1f92b0": {
+  "fit": "Matches operational domain and process-heavy product focus.",
+  "gap": "Requires more years of direct PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6f3e75df3ad866c3": {
+  "fit": "product analyst with strong analytical background",
+  "gap": "limited finance product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7a25244904f32e1a": {
+  "fit": "Strong fit for her analytical and operational strengths.",
+  "gap": "More data-focused than a direct PM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=0e2d47eefc4b4c01": {
+  "fit": "Strong operational, analytical, and stakeholder management alignment.",
+  "gap": "Business Analyst focus lacks direct product ownership.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1c862b420f6ca4af": {
+  "fit": "MBA, analytical, some tech exposure",
+  "gap": "lacks senior product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=5c6d9d518e08c6f6": {
+  "fit": "High-level strategic role in a large bank.",
+  "gap": "Requires significant prior PM leadership experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=58ff2ab855354f6b": {
+  "fit": "Operational background and industrial domain fit.",
+  "gap": "Lacks required 3 years Magento experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1c9b7f10498ff54e": {
+  "fit": "low domain, language",
+  "gap": "needs fluent Dutch, audit experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=4fb80d00790c0082": {
+  "fit": "Operations/Engineering domain match, strong stakeholder management skills.",
+  "gap": "Requires more mature internal corporate/product leadership experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d080b4ccafa04829": {
+  "fit": "Strong operational background; aligns with digital environment.",
+  "gap": "Requires 4+ years specialized CRO expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=27d5ca1e46b1944d": {
+  "fit": "Analytical leadership, ops domain",
+  "gap": "No formal business analysis experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0b509e5e9cb91ab0": {
+  "fit": "Matches operational/stakeholder complexity from her background.",
+  "gap": "Requires deeper established product management seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d5601c7fba637eef": {
+  "fit": "Transferable operations experience, stakeholder management skills.",
+  "gap": "Requires Dutch language fluency for public sector.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c8eb27e12a0185b0": {
+  "fit": "Strong operational background and complex stakeholder experience.",
+  "gap": "Requires deeper technical/DevOps domain expertise and seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=428e9f208935507e": {
+  "fit": "domain match",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f1ab35861854da42": {
+  "fit": "Strong domain/ops alignment; product-adjacent business analysis role.",
+  "gap": "Needs to frame BA as product experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
