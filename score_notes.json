@@ -2363,5 +2363,25 @@
   "fit": "Matches tech product context and location",
   "gap": "Lacks required 4-6 years PM experience",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498082753": {
+  "fit": "Domain relevance, but seniority mismatch",
+  "gap": "Lacks senior product leadership",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499260031": {
+  "fit": "MBA, analytical, domain-relevant experience",
+  "gap": "No proven product shipping, Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a21503f7e2d47cbd": {
+  "fit": "Intel domain (Edge/AI) matches engineering background.",
+  "gap": "High seniority expectation exceeds entry-level status.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490346052": {
+  "fit": "Matches Product Owner role for MBA transition",
+  "gap": "Lack of direct e-commerce experience",
+  "by": "gemini-3.1-flash-lite"
  }
 }
