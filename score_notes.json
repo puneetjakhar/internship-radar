@@ -1793,5 +1793,15 @@
   "fit": "Matches technical/operations background and domain.",
   "gap": "Requires deeper domain expertise than current experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=875179422e8d1489": {
+  "fit": "domain‑adjacent leadership",
+  "gap": "lacks semiconductor product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4482542619": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "Limited PM experience, language",
+  "by": "groq gpt-oss-120b"
  }
 }
