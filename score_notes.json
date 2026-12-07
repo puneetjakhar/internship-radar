@@ -2458,5 +2458,25 @@
   "fit": "MBA, analytical, domain relevant",
   "gap": "No full-time product manager experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499281419": {
+  "fit": "Product Owner role in Netherlands for post-MBA",
+  "gap": "No description; missing fintech domain edge",
+  "by": "gemini-3.5-flash"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8379087": {
+  "fit": "Strong stakeholder/strategy skills, domain exposure to Fintech.",
+  "gap": "Role is enablement/L&D, not core product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010328583142": {
+  "fit": "Industrial product background matches ONGC/Operations experience.",
+  "gap": "Dutch language required; physical product focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010324619438": {
+  "fit": "Matches functional role for post-MBA entry.",
+  "gap": "Language barrier; NPO context not tech-heavy.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
