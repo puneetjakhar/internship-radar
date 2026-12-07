@@ -2798,5 +2798,10 @@
   "fit": "Matches junior level and AI/tech domain.",
   "gap": "Requires engineering/coding skills she lacks.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4471908302": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "lacks senior PM experience",
+  "by": "groq gpt-oss-120b"
  }
 }
