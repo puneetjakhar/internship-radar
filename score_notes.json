@@ -2383,5 +2383,15 @@
   "fit": "Matches Product Owner role for MBA transition",
   "gap": "Lack of direct e-commerce experience",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498445133": {
+  "fit": "MBA, domain experience, entry-level",
+  "gap": "No Dutch, no proven PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499241537": {
+  "fit": "MBA, leadership, domain knowledge",
+  "gap": "No program manager experience",
+  "by": "groq gpt-oss-120b"
  }
 }
