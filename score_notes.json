@@ -1603,5 +1603,75 @@
   "fit": "NL location, tech and AI domain focus",
   "gap": "Likely requires coding/engineering skills she lacks",
   "by": "gemini-3.5-flash"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager---Identity---Access-Management--IAM-_R0061114": {
+  "fit": "Strong academic and analytical background.",
+  "gap": "Requires senior experience and domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Lead-Product-Manager---Integrations---Data-Connectivity_R0060068-1": {
+  "fit": "Strong quantitative/analytical MBA background fits data roles.",
+  "gap": "Senior title requires substantial direct PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Director--Product-Platform_R0060056": {
+  "fit": "No fit",
+  "gap": "Extreme seniority mismatch; she is entry-level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Lead-Product-Manager-for-PHA_R0060713-2": {
+  "fit": "Wolters Kluwer aligns with domain/regional focus.",
+  "gap": "Requires senior experience she does not possess.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Hoevelaken/Associate-Product-Director_R0056896-1": {
+  "fit": "No direct match for executive level role",
+  "gap": "Requires senior experience she lacks",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498181045": {
+  "fit": "Strong operational and analytical background.",
+  "gap": "Too senior; lacks required product management years.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4483722552": {
+  "fit": "Matches her industrial and technical domain strength.",
+  "gap": "Too senior; lacks required full-time PM tenure.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498950079": {
+  "fit": "Role aligns with target seniority and function.",
+  "gap": "Dutch title suggests fluent Dutch likely required.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487986923": {
+  "fit": "Based in Amsterdam; aligns with tech sector.",
+  "gap": "Principal role requires extensive, proven PM track-record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4430907645": {
+  "fit": "Matches location and general tech industry interest.",
+  "gap": "Title requires significant senior product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490363599": {
+  "fit": "Leadership experience and operational background align well",
+  "gap": "Title 'Lead' implies seniority exceeding her profile",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497542852": {
+  "fit": "Product management title",
+  "gap": "Retail physical goods, likely requires Dutch language",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495899076": {
+  "fit": "Strong domain alignment with industrial pump manufacturing",
+  "gap": "Likely physical product focus, not tech software",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487294172": {
+  "fit": "Matches Product Owner scope and technical aptitude.",
+  "gap": "Financial domain lack; operational focus over software.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
