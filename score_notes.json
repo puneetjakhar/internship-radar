@@ -2428,5 +2428,35 @@
   "fit": "Domain knowledge, analytical",
   "gap": "No coding skills",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=fbf75bd44775fa27": {
+  "fit": "energy domain, MBA, stakeholder experience",
+  "gap": "limited Dutch, no SAP/tech product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499272227": {
+  "fit": "MBA, product club, relevant domain",
+  "gap": "Limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498486404": {
+  "fit": "Energy domain, MBA, Netherlands",
+  "gap": "No full-time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498424981": {
+  "fit": "Industrial tech, analytical background",
+  "gap": "Limited Dutch proficiency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496486077": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "Lacks proven product track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499249616": {
+  "fit": "MBA, analytical, domain relevant",
+  "gap": "No full-time product manager experience",
+  "by": "groq gpt-oss-120b"
  }
 }
