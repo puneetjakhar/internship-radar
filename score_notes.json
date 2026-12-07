@@ -1803,5 +1803,185 @@
   "fit": "MBA, analytical, relevant domain",
   "gap": "Limited PM experience, language",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496438585": {
+  "fit": "MBA, analytical, domain relevant",
+  "gap": "No Dutch, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499222571": {
+  "fit": "Strong engineering and industrial domain alignment",
+  "gap": "No formal full-time PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496432569": {
+  "fit": "Product Owner role based in Amsterdam Area",
+  "gap": "No job description available to assess requirements",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497005717": {
+  "fit": "Strong domain match in geospatial/mapping tech.",
+  "gap": "Requires Senior PM experience she lacks.",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496340965": {
+  "fit": "Relevant job title; local Dutch role.",
+  "gap": "Financial sector requires domain expertise; junior experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488809089": {
+  "fit": "Energy domain match, Product Owner level",
+  "gap": "No description available; AI technical requirements unknown",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4491587576": {
+  "fit": "Strong domain match for ABB's industrial focus.",
+  "gap": "Cybersecurity requires domain depth she currently lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480356325": {
+  "fit": "Domain depth in complex infrastructure products.",
+  "gap": "Lacks required seniority and product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4040446545": {
+  "fit": "Strong supply chain and operations domain fit",
+  "gap": "No job description to verify required experience",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4491288790": {
+  "fit": "Aligned with tech product/AI interest.",
+  "gap": "No description; potential seniority/technical mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491317351": {
+  "fit": "Matches domain interest; location is perfect.",
+  "gap": "Senior title requires proven product leadership history.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489483305": {
+  "fit": "Data/Integration domain aligns with her technical background.",
+  "gap": "Lacks 4-6 years of professional PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4437466846": {
+  "fit": "Tech company product role in Netherlands",
+  "gap": "Requires senior PM experience Vanshika lacks",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4487990896": {
+  "fit": "Strong engineering background, good PM potential.",
+  "gap": "Lacks required deep technical security/database expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490590402": {
+  "fit": "Relevant product role in Netherlands industrial/tech domain",
+  "gap": "Requires senior PM experience she does not have",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497632567": {
+  "fit": "Product role located in the Netherlands",
+  "gap": "Requires executive product leadership experience she lacks",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4472565250": {
+  "fit": "Netherlands tech company, strong analytical background",
+  "gap": "Lacks required senior product management experience",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492798934": {
+  "fit": "Product owner title in tech domain",
+  "gap": "Requires Associate Director level seniority and AI/ML expertise",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4483872287": {
+  "fit": "Product management role in the Netherlands",
+  "gap": "Requires senior PM experience and banking domain",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497556450": {
+  "fit": "Digital product leadership in mobility domain",
+  "gap": "Requires executive level leadership and extensive experience",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4494832168": {
+  "fit": "Strong transferable skills and technical academic background.",
+  "gap": "Title implies seniority exceeding her current experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484688093": {
+  "fit": "Matches Product Owner/operations-heavy product role",
+  "gap": "Requires senior experience she lacks",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494911507": {
+  "fit": "Matches 'Product Owner' role level and ambition.",
+  "gap": "Fintech domain mismatch and no direct experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493442540": {
+  "fit": "Strong analytical background and MBA, finance exposure.",
+  "gap": "Too senior; title suggests established PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485902730": {
+  "fit": "Product Owner matches MBA post-grad level.",
+  "gap": "No description; potential mismatch in functional domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491826594": {
+  "fit": "None",
+  "gap": "Requires executive leadership experience",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4495295659": {
+  "fit": "Strong academic background and analytical potential.",
+  "gap": "Title exceeds her current experience level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497725004": {
+  "fit": "Operations background aligns with automotive industry operations.",
+  "gap": "Business analysis is not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492448209": {
+  "fit": "Analytical background and business operations experience",
+  "gap": "Workday ERP focus, not tech product management",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4489477768": {
+  "fit": "Strong analytical background and MBA AI interest",
+  "gap": "No job description available to verify scope",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498220897": {
+  "fit": "Relevant functional title in a technical environment.",
+  "gap": "Likely requires fluent Dutch for hospital stakeholder management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496733372": {
+  "fit": "Industrial background aligns well with steel machinery.",
+  "gap": "Location, lack of Dutch, limited tech experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495816420": {
+  "fit": "Relevant functional title in the Netherlands.",
+  "gap": "Dutch language likely required; role details missing.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490402891": {
+  "fit": "Domain alignment with transport and operations background.",
+  "gap": "No description; potential Dutch language barrier.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4464617470": {
+  "fit": "Matches junior level and target career transition",
+  "gap": "Lack of full-time PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492577558": {
+  "fit": "Low-level role fits general candidate seniority.",
+  "gap": "Retail/FMCG product role, not tech product management.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
