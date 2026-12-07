@@ -1768,5 +1768,10 @@
   "fit": "Matches operational background and product-adjacent focus.",
   "gap": "Lacks specific software product management history.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499207861": {
+  "fit": "Matches PM transition path and domain experience.",
+  "gap": "Requires specific internal product platform knowledge.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
