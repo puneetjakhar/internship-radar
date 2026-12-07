@@ -1673,5 +1673,80 @@
   "fit": "Matches Product Owner scope and technical aptitude.",
   "gap": "Financial domain lack; operational focus over software.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496912129": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493926637": {
+  "fit": "MBA, analytical, Dutch beginner",
+  "gap": "Finance domain, senior experience lacking",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=f33697f54fe83a7e": {
+  "fit": "Covers process management and data-driven decisions",
+  "gap": "Requires fluent Dutch and physical agriculture context",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4489276221": {
+  "fit": "Operations background aligns with delivery-focused product roles.",
+  "gap": "Senior 'Lead' title exceeds her current experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4401721803": {
+  "fit": "Fits product management and integration domains",
+  "gap": "Lacks specific experience in payroll systems",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496413051": {
+  "fit": "Strong domain match with her energy/operations background.",
+  "gap": "Likely physical/hardware product, not software PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493409813": {
+  "fit": "Product manager title aligns with career goal.",
+  "gap": "Knauf is industrial/construction, likely not tech product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4438305258": {
+  "fit": "High-growth tech company, strong analytical foundation.",
+  "gap": "Insufficient PM experience for Senior level role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493622350": {
+  "fit": "Strong analytical background fits monetization strategy.",
+  "gap": "Lacks direct track record in product monetization.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487996845": {
+  "fit": "Matches PM role and tech environment.",
+  "gap": "Needs proven software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4486892328": {
+  "fit": "Matches her operational background and MBA skillset.",
+  "gap": "Lack of direct formal product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489154658": {
+  "fit": "Matches technical background and product interests.",
+  "gap": "Lack of clear product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4471851820": {
+  "fit": "Product Owner role in Utrecht",
+  "gap": "Likely requires Dutch language fluency",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497193596": {
+  "fit": "Domain matches, but seniority is too high.",
+  "gap": "Requires senior experience she does not possess.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4468167749": {
+  "fit": "High-level product role in the Netherlands.",
+  "gap": "Grossly overqualified seniority for current candidate.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
