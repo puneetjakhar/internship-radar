@@ -2523,5 +2523,95 @@
   "fit": "Operations background and proximity to tech products.",
   "gap": "Role is BA, not Product Management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496478644": {
+  "fit": "Strong operations and stakeholder management background.",
+  "gap": "Role is operational, not core Product Management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496478469": {
+  "fit": "Operational, cross-functional and stakeholder management skills.",
+  "gap": "It is program management, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a63b5d51e1bd2290": {
+  "fit": "Not a tech/digital product management role.",
+  "gap": "Retail assortment role, requires native-level Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/HBP-Amsterdam---Haarlerbergpark/Senior-Product-Manager-ING-Wonen_REQ-10124287-1": {
+  "fit": "Matches corporate/strategy background and MBA profile.",
+  "gap": "Lacks required senior-level product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/Product-Domain-Lead-Payments_REQ-10124608": {
+  "fit": "Strong analytical and stakeholder management background",
+  "gap": "Too senior; requires significant domain fintech experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Global-Product-Manager-Philips-Hue_366989-1": {
+  "fit": "Matches domain (industrial/hardware) and location.",
+  "gap": "Contract role; she seeks full-time permanent.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1": {
+  "fit": "No fit; career stage mismatch.",
+  "gap": "Requires senior experience she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497393948": {
+  "fit": "Matches potential and aligns with PM transition",
+  "gap": "Lack of proven full-time PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495593939": {
+  "fit": "Relevant technical background and MBA pivot potential.",
+  "gap": "Lack of direct, long-term software product shipping.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/Lemonade/584df396-3464-4aeb-b163-d201475b9139": {
+  "fit": "High-level domain expertise in insurance required.",
+  "gap": "She lacks required experience and visa sponsorship.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479322281": {
+  "fit": "Prosus brand and Amsterdam location.",
+  "gap": "Role is too senior; she lacks PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498278869": {
+  "fit": "Matches technical analytical background and operations experience.",
+  "gap": "Lacks specific High-Performance Computing domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4464612437": {
+  "fit": "Matches technical program management scope.",
+  "gap": "Too senior; she lacks PM track record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476319681": {
+  "fit": "Technical domain aligns with mobility experience.",
+  "gap": "Extremely senior role; requires significant industry expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4470910680": {
+  "fit": "Matches operational, cross-functional leadership experience well.",
+  "gap": "Is program management, not direct product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489914968": {
+  "fit": "Matches her operational, engineering, and automotive background.",
+  "gap": "Not a pure product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488694010": {
+  "fit": "Matches operational/coordination skills from ONGC background.",
+  "gap": "It is program management, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491164925": {
+  "fit": "Matches operational, industrial, and mobility domain background",
+  "gap": "Program management isn't pure product management",
+  "by": "gemini-3.1-flash-lite"
  }
 }
