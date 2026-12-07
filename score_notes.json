@@ -1193,5 +1193,205 @@
   "fit": "Strong operational background and domain relevance.",
   "gap": "Requires senior PM experience she lacks.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491014136": {
+  "fit": "MBA, analytical, energy/tech domain",
+  "gap": "Limited Dutch, no full PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488214837": {
+  "fit": "Relevant functional role, good for post-MBA entry.",
+  "gap": "Lacks specific domain expertise in digital banking.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488152299": {
+  "fit": "Product manager role, Dutch employer.",
+  "gap": "Unlikely a tech role, FMCG focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489261541": {
+  "fit": "low language fit",
+  "gap": "needs fluent Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497181445": {
+  "fit": "Matches desired job title and location",
+  "gap": "Language barrier, unclear product type, no description",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494831288": {
+  "fit": "Matches operational/industrial background and mobility domain",
+  "gap": "Likely physical/hardware product, not software",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4449754079": {
+  "fit": "Matches domain (industrial/hardware) and analytical background",
+  "gap": "Lack of full-time technical PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4464507973": {
+  "fit": "MBA, analytical, domain‑relevant",
+  "gap": "No Dutch, limited PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495004929": {
+  "fit": "Matches operations background and tech-enabled product interest.",
+  "gap": "Lacks direct, long-term software product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494087792": {
+  "fit": "Matches junior title, local, and full-time.",
+  "gap": "Physical goods, not tech/software product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479825905": {
+  "fit": "Matches her industrial and operations domain background",
+  "gap": "Lacks specific software product shipping experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4483110148": {
+  "fit": "Matches engineering and heavy industrial background",
+  "gap": "Portfolio level usually requires extensive product experience",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498179941": {
+  "fit": "Strong quantitative background and product strategy potential.",
+  "gap": "Lacks specific ALM/Fintech domain and senior experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497165960": {
+  "fit": "Matches desired role type and location.",
+  "gap": "Language barrier; title is in Dutch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493642091": {
+  "fit": "Strong academic and analytical background",
+  "gap": "Lacks required senior-level product management experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4440796112": {
+  "fit": "Strong analytical background and MBA credentials.",
+  "gap": "Lacks required 4-6 years of software PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4429843226": {
+  "fit": "Fintech exposure via MBA/product interest.",
+  "gap": "Targeted seniority is too high for candidate.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476706006": {
+  "fit": "Matches her target entry-level/associate product seniority.",
+  "gap": "Dutch title suggests potential language barrier risk.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491622594": {
+  "fit": "Matches PM career pivot, relevant location",
+  "gap": "Lacks long-term software product experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489494630": {
+  "fit": "Strong quantitative foundation and relevant tech interest.",
+  "gap": "Title requires seniority well beyond current experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4466394807": {
+  "fit": "Strong academic background and domain transferability.",
+  "gap": "Title implies seniority exceeding her current experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489127870": {
+  "fit": "Relevant technical operations and analytical background.",
+  "gap": "Requires senior experience; likely overly specialized/niche.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1ff8408f5e3999ea": {
+  "fit": "Operations background and commercial mindset.",
+  "gap": "This is non-digital/physical procurement, not tech PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492992268": {
+  "fit": "Strong domain interest, retail operations alignment",
+  "gap": "Too senior; title implies extensive product leadership",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3ae8a01e1c808f69": {
+  "fit": "Matches operational/data-driven background slightly.",
+  "gap": "Language requirement (Dutch) and non-technical, operational domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=431c8c281a373a16": {
+  "fit": "Matches domain (industrial/technical) and MBA strategic background.",
+  "gap": "Requires fluency in Dutch and senior PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1d8eb8f83d961ea1": {
+  "fit": "Government operations match her industrial experience.",
+  "gap": "Dutch language fluency requirement is absolute.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8ef7a88cb3411826": {
+  "fit": "Fits MBA/operations background and analytical process improvement.",
+  "gap": "Language barrier; role is CRM/ERP administration focused.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=e917b294aab6e10e": {
+  "fit": "Industrial domain aligns with background experience.",
+  "gap": "Requires fluency in Dutch and senior experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=aa2f9f98d8074f50": {
+  "fit": "Matches 'Product Management' title keyword.",
+  "gap": "Full-time candidate, not looking for internships.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=864f6118fb0ef761": {
+  "fit": "Matches Product Owner role, research domain suitability.",
+  "gap": "Language requirement (Dutch) and limited PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=7dc85b71827ce4f9": {
+  "fit": "Process analysis and stakeholder management experience.",
+  "gap": "Requires fluent Dutch and Dynamics 365 expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4462434383": {
+  "fit": "Strong commercial strategy alignment with MBA background.",
+  "gap": "Lacks full-time product experience; potentially Dutch-language heavy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=07c7a45be55b05ac": {
+  "fit": "Strong strategic and analytical background.",
+  "gap": "Requires senior experience and leadership skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=59cb1d66816df3cf": {
+  "fit": "Strong leadership potential and strategic background.",
+  "gap": "Requires 5+ years proven commercial/B2B strategy expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d286a829f9cb1a1a": {
+  "fit": "Domain interest in software, Agile experience.",
+  "gap": "Requires fluent Dutch, 2+ years PO experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=4c328e846e290eb9": {
+  "fit": "Matches operations-heavy product background perfectly.",
+  "gap": "Requires 3 years of direct PO experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=3651a1dcf839e828": {
+  "fit": "Strong analytical background and tech affinity.",
+  "gap": "Requires fluent Dutch and 3+ years experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8f0b89fd273db65d": {
+  "fit": "Not a tech PM role.",
+  "gap": "Fashion retail focus; lacks relevant domain experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=80126fc7b7d5f664": {
+  "fit": "Operational experience and systems mindset align well.",
+  "gap": "Heavy Salesforce admin focus requires technical setup skills.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
