@@ -1983,5 +1983,150 @@
   "fit": "Low-level role fits general candidate seniority.",
   "gap": "Retail/FMCG product role, not tech product management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499239240": {
+  "fit": "PO role aligns with MBA/PM transition path.",
+  "gap": "Requires deeper software engineering/AI domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ed30afc9661ce6d5": {
+  "fit": "Strong operational, analytical, and domain-adjacent background.",
+  "gap": "Lacks required full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496785035": {
+  "fit": "Domain alignment with AI/hardware tech focus.",
+  "gap": "Requires senior experience and deep technical expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bf9d41efdfb45bd8": {
+  "fit": "Experience managing large operational assets.",
+  "gap": "Demands senior leadership experience she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489467111": {
+  "fit": "Matches operational background and warehouse domain relevance.",
+  "gap": "Lack of direct software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=501e0c2b80a2d64f": {
+  "fit": "Strong operations and stakeholder management background.",
+  "gap": "Requires deep infrastructure knowledge and Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4456186852": {
+  "fit": "Operational background aligns with industrial operations product.",
+  "gap": "Product Owner title often leans operational/execution-heavy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494731600": {
+  "fit": "Strong strategic background, top-tier company fit.",
+  "gap": "Not a direct product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489092753": {
+  "fit": "Matches operations background and automotive domain.",
+  "gap": "Role leans towards supply chain, not product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494014933": {
+  "fit": "Matches strategy/operations background and MBA profile.",
+  "gap": "Lacks established full-time PM track record.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492149634": {
+  "fit": "Early-career product operational role.",
+  "gap": "It is physical retail/cosmetics, not tech PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4457276472": {
+  "fit": "Operations background aligns with Product Ops function.",
+  "gap": "Staff seniority far exceeds candidate's experience level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487285434": {
+  "fit": "Marketing-adjacent product role matches MBA strategy focus",
+  "gap": "No domain expertise in financial brokerage",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496647168": {
+  "fit": "Aligns with her MBA and CRM interest",
+  "gap": "Too senior; she lacks years of PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491869371": {
+  "fit": "None, except for Amsterdam location.",
+  "gap": "Staff level requires years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490695908": {
+  "fit": "Matches PM title and regional location.",
+  "gap": "Likely marketing/sales focused, not true product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498841753": {
+  "fit": "Business role, leverages strategy and stakeholder experience.",
+  "gap": "Primarily sales/account management, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=d7313c6ed349a4d5": {
+  "fit": "Physical goods expertise, but incorrect seniority/domain.",
+  "gap": "Requires 10+ years fashion/creative experience; not tech PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497522311": {
+  "fit": "Growth roles leverage analytical MBA skillsets.",
+  "gap": "Role focus is marketing-adjacent, not pure PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492920826": {
+  "fit": "Matches Growth/GTM ambition and operational background.",
+  "gap": "Growth roles often require specific digital experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494100747": {
+  "fit": "Early-stage startup environment, Netherlands location.",
+  "gap": "Role requires coding; she is non-technical.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498293291": {
+  "fit": "Matches her operational and engineering background well.",
+  "gap": "Likely requires specific data center infrastructure experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495280279": {
+  "fit": "Growth and AI product focus match profile.",
+  "gap": "Requires more experience than candidate possesses.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487761774": {
+  "fit": "Program management aligns with operational background",
+  "gap": "Seniority mismatch, lacks relevant IT transformation experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496923254": {
+  "fit": "Matches operations background and analytical skill set.",
+  "gap": "Program management is distinct from product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4470914403": {
+  "fit": "Matches operations and stakeholder management background.",
+  "gap": "Program management isn't direct product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4474477014": {
+  "fit": "Operations background matches program management.",
+  "gap": "Requires senior seniority and specific firmware expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491760966": {
+  "fit": "Matches her operational and analytical background well.",
+  "gap": "Requires specific TPM experience, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4437669380": {
+  "fit": "Transferable experience in large-scale infrastructure projects.",
+  "gap": "Title implies seniority and technical depth mismatch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
