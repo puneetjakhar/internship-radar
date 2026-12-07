@@ -2268,5 +2268,100 @@
   "fit": "Strong quantitative, analytical background and local presence.",
   "gap": "Lacks established track record shipping software products.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2e8e1d8ebc29ece3": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Limited Dutch, no AI experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498099832": {
+  "fit": "Strong quantitative and analytical engineering background.",
+  "gap": "Lacks specific AI/ML depth and software experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498097487": {
+  "fit": "Transferable leadership and operations experience.",
+  "gap": "Program management, not product ownership/strategy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487926254": {
+  "fit": "Strong organizational skills from operations background.",
+  "gap": "Release management is not core product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489529360": {
+  "fit": "Strong analytical/commercial background; relevant tech-scale environment.",
+  "gap": "Role focuses on GTM/Pricing, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497639441": {
+  "fit": "Matches operations background and proximity to tech.",
+  "gap": "Lack of direct program management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488849842": {
+  "fit": "High-level strategic role in hardware/robotics domain.",
+  "gap": "Vanshika lacks the necessary 10+ years experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496737203": {
+  "fit": "Matches desired role, location, and seniority level.",
+  "gap": "Lack of job description creates uncertainty.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492149160": {
+  "fit": "Strategic background aligns with business strategy roles.",
+  "gap": "Vanshika is pre-MBA; lacks requisite senior leadership experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491622691": {
+  "fit": "Large, established company in relevant region.",
+  "gap": "Seniority gap; requires extensive product leadership experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479352952": {
+  "fit": "Matches GTM interest and operational background.",
+  "gap": "Not a core product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4474831614": {
+  "fit": "Matches operational/industrial background and technical aptitude.",
+  "gap": "Likely requires more product shipping experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4404081460": {
+  "fit": "Good match for her industrial operations background.",
+  "gap": "Commercial focus may diverge from core product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492931509": {
+  "fit": "Matches domain (energy) and operational background.",
+  "gap": "Likely physical/hardware focus, not software PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487463854": {
+  "fit": "Operations and energy domain expertise strong.",
+  "gap": "Not a direct Product Management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4490720928": {
+  "fit": "Matches customer-facing and solutions-oriented nature.",
+  "gap": "Requires coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498248915": {
+  "fit": "Amsterdam location at top AI company",
+  "gap": "Requires engineering coding and cybersecurity skills",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4489825715": {
+  "fit": "Fits MBA profile and general PM trajectory.",
+  "gap": "Lack of full-time PM work experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491925732": {
+  "fit": "Matches tech product context and location",
+  "gap": "Lacks required 4-6 years PM experience",
+  "by": "gemini-3.1-flash-lite"
  }
 }
