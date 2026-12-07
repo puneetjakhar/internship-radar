@@ -1748,5 +1748,40 @@
   "fit": "High-level product role in the Netherlands.",
   "gap": "Grossly overqualified seniority for current candidate.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498035131": {
+  "fit": "Transport/maps domain, analytical background",
+  "gap": "Limited Dutch, no full PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4481737348": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "No Dutch, no full‑time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491317351": {
+  "fit": "Domain edge, MBA, analytical",
+  "gap": "Insufficient product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Global-Product-Manager-Philips-Hue_366989-1": {
+  "fit": "Strong brand and hardware product relevance.",
+  "gap": "Contract role, likely senior requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491925732": {
+  "fit": "MBA, analytical, energy/maps domain",
+  "gap": "Insufficient product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491869371": {
+  "fit": "Growth focus, analytical background",
+  "gap": "Insufficient product‑management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490590402": {
+  "fit": "Domain alignment with industrial/technical product focus.",
+  "gap": "Lacks the required 5+ years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
