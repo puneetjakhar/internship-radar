@@ -2753,5 +2753,50 @@
   "fit": "Operates within a technical healthcare domain.",
   "gap": "Non-digital role, requires fluent Dutch, sales-oriented.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1b706088acddb6c7": {
+  "fit": "domain mismatch",
+  "gap": "no Dutch/German, no tourism experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/HBP-Amsterdam---Haarlerbergpark/Customer-Journey-Expert---Product-manager_REQ-10124498-2": {
+  "fit": "Good fit for post-MBA product transition.",
+  "gap": "Lack of fintech-specific domain experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498629181": {
+  "fit": "Strong transferable skills, analytical background.",
+  "gap": "No dedicated full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494436802": {
+  "fit": "MBA, domain experience",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4487872967": {
+  "fit": "None, completely outside her current seniority level.",
+  "gap": "Requires senior leadership experience she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496248075": {
+  "fit": "Matches operational/energy background and program management skills.",
+  "gap": "Too senior; lacks specific OT product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496296405": {
+  "fit": "Matches project management background, Netherlands location.",
+  "gap": "Not tech product management; pharma domain focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496458507": {
+  "fit": "Strong quantitative, analytical engineering background.",
+  "gap": "Requires technical coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496362691": {
+  "fit": "Matches junior level and AI/tech domain.",
+  "gap": "Requires engineering/coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
