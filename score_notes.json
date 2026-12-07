@@ -2393,5 +2393,40 @@
   "fit": "MBA, leadership, domain knowledge",
   "gap": "No program manager experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498455678": {
+  "fit": "MBA, analytics, domain relevance",
+  "gap": "No full-time product manager experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498428593": {
+  "fit": "domain edge, MBA background",
+  "gap": "needs fluent Dutch, digital product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499264109": {
+  "fit": "Domain edge, MBA",
+  "gap": "Insufficient senior product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499260661": {
+  "fit": "strategy/growth, MBA background",
+  "gap": "no product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498460737": {
+  "fit": "MBA, analytics, map domain",
+  "gap": "No full product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498469546": {
+  "fit": "Domain edge, analytical background",
+  "gap": "Requires coding, senior technical role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496452879": {
+  "fit": "Domain knowledge, analytical",
+  "gap": "No coding skills",
+  "by": "groq gpt-oss-120b"
  }
 }
