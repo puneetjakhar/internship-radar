@@ -2523,5 +2523,95 @@
   "fit": "Operations background and proximity to tech products.",
   "gap": "Role is BA, not Product Management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=a63b5d51e1bd2290": {
+  "fit": "Not a digital tech product management role.",
+  "gap": "Pure retail category operations, not technology product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Medior-Business-Analyst-Tech4Ops_JR_00148483": {
+  "fit": "Strong operations, analytical background, technical environment",
+  "gap": "Role is BA, not product; banking domain shift",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6675d76d80a51d17": {
+  "fit": "Perfect domain match, ideal entry-level PM role.",
+  "gap": "Needs to demonstrate rapid transition to software.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492141517": {
+  "fit": "Strong analytical background.",
+  "gap": "Too senior; title implies high-level seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/Lemonade/584df396-3464-4aeb-b163-d201475b9139": {
+  "fit": "Strong quantitative, analytical, and strategy background.",
+  "gap": "Requires 8+ years experience; US-based role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499246608": {
+  "fit": "Good entry-to-mid level product role match.",
+  "gap": "Lack of full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492906432": {
+  "fit": "Matches desired title and location profile.",
+  "gap": "Lack of full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487475181": {
+  "fit": "Strong quantitative, analytical, and business-focused background.",
+  "gap": "Role is BA, not Product Management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492153399": {
+  "fit": "Transferable operations and strategy experience.",
+  "gap": "Non-tech product; agriculture/feed industry focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492059471": {
+  "fit": "Relevant technical product role in the Netherlands",
+  "gap": "Lacks specific full-time software PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=1b706088acddb6c7": {
+  "fit": "Matches operations background and stakeholder management.",
+  "gap": "Not a tech PM role; requires German/tourism.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Lead-Business-Analyst---Tech4Ops_JR_00148319": {
+  "fit": "Operations background aligns with Business Analyst scope.",
+  "gap": "Title is seniority-inflated; not a Product role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4487872967": {
+  "fit": "None; vastly exceeds current experience level.",
+  "gap": "Requires senior leadership experience not yet attained.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491164925": {
+  "fit": "Matches operations background and automotive domain.",
+  "gap": "Title is program management, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498438485": {
+  "fit": "Matches goal of entering product-adjacent roles.",
+  "gap": "Likely low-tech, potentially Dutch-language intensive role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2a89f3d593a72f58": {
+  "fit": "Matches her operational and engineering domain background.",
+  "gap": "This is a mechanical engineering role, not product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476252521": {
+  "fit": "Operations background; potential for industry pivot.",
+  "gap": "Likely requires Dutch, sales-focused, hardware-heavy, not PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4469853254": {
+  "fit": "Matches her industrial/operational domain background.",
+  "gap": "Dutch language, commercial title, non-digital product focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
