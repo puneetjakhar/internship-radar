@@ -1748,5 +1748,25 @@
   "fit": "High-level product role in the Netherlands.",
   "gap": "Grossly overqualified seniority for current candidate.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://alliander.wd3.myworkdayjobs.com/alliander/job/ARNHEM/Product-Owner-Business-Domein-Kleinverbruik_JR19881-2": {
+  "fit": "Matches domain interest; energy sector experience.",
+  "gap": "Dutch fluency likely required for this role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480218653": {
+  "fit": "Fintech industry relevance and strong analytical background.",
+  "gap": "Lacks the required years of product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496297399": {
+  "fit": "Strong academic background and domain transferability.",
+  "gap": "Lack of full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496625471": {
+  "fit": "Matches operational background and product-adjacent focus.",
+  "gap": "Lacks specific software product management history.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
