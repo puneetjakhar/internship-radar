@@ -1773,5 +1773,25 @@
   "fit": "Matches PM transition path and domain experience.",
   "gap": "Requires specific internal product platform knowledge.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488949395": {
+  "fit": "MBA, domain relevance, analytical background",
+  "gap": "Limited full-time product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498035131": {
+  "fit": "Strong operational background aligns with transport industry.",
+  "gap": "Likely requires fluent Dutch for NS stakeholder management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495560445": {
+  "fit": "Domain edge limited",
+  "gap": "Insufficient Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493097428": {
+  "fit": "Matches technical/operations background and domain.",
+  "gap": "Requires deeper domain expertise than current experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
