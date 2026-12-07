@@ -2478,5 +2478,50 @@
   "fit": "Matches functional role for post-MBA entry.",
   "gap": "Language barrier; NPO context not tech-heavy.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499269012": {
+  "fit": "MBA, strategy experience",
+  "gap": "Not product management role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498495792": {
+  "fit": "MBA, analytical skills, product interest",
+  "gap": "Fintech domain, no PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499298238": {
+  "fit": "Analytical background suits product analyst role.",
+  "gap": "Principal seniority exceeds candidate's experience level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4481737348": {
+  "fit": "Matches her industrial and operational domain background.",
+  "gap": "VDL often requires Dutch for stakeholder management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4467574932": {
+  "fit": "Matches company domain and product scope.",
+  "gap": "Extreme seniority mismatch; she is entry-level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479044715": {
+  "fit": "Analytical role, leverages background, Rotterdam-based candidate.",
+  "gap": "Non-product role, business analysis focus, remote.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496105453": {
+  "fit": "Analytical background, strong education, relevant location.",
+  "gap": "Flow Traders role is likely non-product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495293269": {
+  "fit": "Analytical skills and stakeholder management experience",
+  "gap": "Lack of focus on true product management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494607529": {
+  "fit": "Operations background and proximity to tech products.",
+  "gap": "Role is BA, not Product Management.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
