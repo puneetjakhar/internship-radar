@@ -3143,5 +3143,10 @@
   "fit": "Matches location, potentially customer-facing nature.",
   "gap": "Requires coding skills, not a PM role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499011669": {
+  "fit": "Analytical MBA, mapping domain, leadership",
+  "gap": "Lacks Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
