@@ -2838,5 +2838,30 @@
   "fit": "MBA, analytical, domain relevance",
   "gap": "No proven product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494122051": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "lacks product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496625161": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498518602": {
+  "fit": "MBA, analytical background",
+  "gap": "Insufficient product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494136421": {
+  "fit": "energy/mobility domain aligns",
+  "gap": "lacks senior product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4463337149": {
+  "fit": "MBA, analytical, energy/maps domain",
+  "gap": "Limited PM experience, beginner Dutch",
+  "by": "groq gpt-oss-120b"
  }
 }
