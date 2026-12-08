@@ -2818,5 +2818,15 @@
   "fit": "Matches Growth/GTM interest and MBA skillset.",
   "gap": "Lack of proven growth product track record.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498627074": {
+  "fit": "Mobility domain relevance",
+  "gap": "Limited PM experience, no Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498668311": {
+  "fit": "Matches domain (energy/industrial/operations) and technical background.",
+  "gap": "Lack of specific hardware/firmware PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
