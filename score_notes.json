@@ -2883,5 +2883,55 @@
   "fit": "Matches pivot to product-centric roles.",
   "gap": "Lacks dedicated software product shipping experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://jobs.ashbyhq.com/Lemonade/a1542105-fe1f-4303-9ef9-4800079b58bb": {
+  "fit": "Strong quantitative background and operational leadership skills.",
+  "gap": "Demands senior PM experience, coding proficiency, and insurance.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489445118": {
+  "fit": "Matches 'Product Owner' title and location goals.",
+  "gap": "Likely finance-focused; lacks digital product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489445120": {
+  "fit": "Matches PM profile and growth function",
+  "gap": "Lack of specific fintech domain experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495306100": {
+  "fit": "Consulting role aligns with MBA strategy background.",
+  "gap": "Likely requires technical coding and engineering skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494205118": {
+  "fit": "Operations background offers relevant problem-solving experience.",
+  "gap": "Requires coding skills and engineering implementation.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494637910": {
+  "fit": "Junior technical role, based in Netherlands.",
+  "gap": "Requires engineering/coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491811768": {
+  "fit": "Early career fellowship aligns with MBA timeline",
+  "gap": "Requires engineering/coding skills candidate lacks",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497315126": {
+  "fit": "Product Manager title matches career goal.",
+  "gap": "Dutch language required for healthcare product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4469853254": {
+  "fit": "Industrial domain match with Lely.",
+  "gap": "Commercial focus, non-PM, requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491762955": {
+  "fit": "Operations background from ONGC engineering",
+  "gap": "Dutch language required, facility/non-tech domain focus",
+  "by": "gemini-3.5-flash"
  }
 }
