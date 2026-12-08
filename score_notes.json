@@ -3003,5 +3003,30 @@
   "fit": "Matches her deep industrial and energy background.",
   "gap": "Language risk, unknown digital/software product scope.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499834517": {
+  "fit": "Physical product domain aligns with engineering background.",
+  "gap": "Likely physical hardware focus, not software product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492153399": {
+  "fit": "Operates within industrial/process-heavy domain.",
+  "gap": "Non-digital product; requires agricultural industry expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Senior-Global-Product-Manager_596309-1": {
+  "fit": "Matches domain interest; senior role level mismatch.",
+  "gap": "Lacks required years of product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4476320377": {
+  "fit": "Operational and stakeholder management overlap with ONGC",
+  "gap": "Not a product management role; physical focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4461124220": {
+  "fit": "Matches operational/strategy background and location.",
+  "gap": "Likely not a product role; operational focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
