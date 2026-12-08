@@ -2953,5 +2953,55 @@
   "fit": "Matches PM role title and tech context.",
   "gap": "No description; potential mismatch in seniority required.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5ed0303758dcc24f": {
+  "fit": "entry-level senior PM, domain mismatch",
+  "gap": "limited PM track record, beginner Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=095c1aa2853bd3a5": {
+  "fit": "Matches operational/engineering background and energy domain.",
+  "gap": "It is industrial project management, not tech PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496880200": {
+  "fit": "Product Manager title matches career transition goal.",
+  "gap": "IC5 seniority is far above her experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488735448": {
+  "fit": "Retail digital product exposure.",
+  "gap": "Extreme seniority mismatch; not a PM role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479148108": {
+  "fit": "None",
+  "gap": "Significant seniority and experience mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ee5344dfc86d1f0f": {
+  "fit": "Transferable operations and analytical background.",
+  "gap": "Dutch language required, physical product focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493446459": {
+  "fit": "Large Dutch financial institution.",
+  "gap": "Requires significant prior product leadership experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484215340": {
+  "fit": "Matches operational/strategy background and IT domain.",
+  "gap": "Program management isn't product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498426570": {
+  "fit": "Matches her industrial background and engineering foundation.",
+  "gap": "Lack of full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493092979": {
+  "fit": "Matches her deep industrial and energy background.",
+  "gap": "Language risk, unknown digital/software product scope.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
