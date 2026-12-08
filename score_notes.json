@@ -2933,5 +2933,25 @@
   "fit": "Operations background from ONGC engineering",
   "gap": "Dutch language required, facility/non-tech domain focus",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=8b73c4bc16638060": {
+  "fit": "Domain edge minimal",
+  "gap": "Lacks Dutch fluency, no physical goods PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=91404498ba51e7a1": {
+  "fit": "Operational experience overlaps with physical product management.",
+  "gap": "This is non-digital/physical product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496668704": {
+  "fit": "Analytical, domain experience, MBA",
+  "gap": "No proven PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491432017": {
+  "fit": "Matches PM role title and tech context.",
+  "gap": "No description; potential mismatch in seniority required.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
