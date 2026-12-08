@@ -2803,5 +2803,20 @@
   "fit": "MBA, analytical, relevant domain",
   "gap": "lacks senior PM experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490682458": {
+  "fit": "MBA, analytical, domain relevant",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4476294758": {
+  "fit": "Domain experience in mobility/maps",
+  "gap": "Insufficient senior product leadership",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490761015": {
+  "fit": "Matches Growth/GTM interest and MBA skillset.",
+  "gap": "Lack of proven growth product track record.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
