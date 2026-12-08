@@ -2868,5 +2868,20 @@
   "fit": "entry-level PM, Netherlands",
   "gap": "no prior full-time product role",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497315126": {
+  "fit": "Product Manager role in South Holland region",
+  "gap": "Dutch job title implies Dutch required, domain mismatch",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4496668704": {
+  "fit": "Matches operations background and technical domain expertise.",
+  "gap": "Lacks specific product management shipping experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497627959": {
+  "fit": "Matches operational background and technical curiosity.",
+  "gap": "Program management title, lacking formal PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
