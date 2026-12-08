@@ -3103,5 +3103,45 @@
   "fit": "Product Owner role matching operations background",
   "gap": "No detailed job description to verify requirements",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499874611": {
+  "fit": "MBA, domain relevance",
+  "gap": "No Dutch, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497435575": {
+  "fit": "some domain relevance",
+  "gap": "no Dutch, limited automotive experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.fugro.com/careers/jobs/R0032686-product-manager-common-data-backbone": {
+  "fit": "MBA, domain, product interest",
+  "gap": "No full PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492591786": {
+  "fit": "MBA, analytical, ops background",
+  "gap": "lacks senior PM experience, coding, domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498696459": {
+  "fit": "Product Owner role open to post-MBA transition",
+  "gap": "No description to assess exact seniority and requirements",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4498167742": {
+  "fit": "Location match, client-facing solution role",
+  "gap": "Title implies coding/engineering skills she lacks",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4491652195": {
+  "fit": "Amsterdam location near tech organization",
+  "gap": "Likely requires writing production code",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4490746721": {
+  "fit": "Matches location, potentially customer-facing nature.",
+  "gap": "Requires coding skills, not a PM role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
