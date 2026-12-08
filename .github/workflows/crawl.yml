@@ -1,8 +1,8 @@
 name: Hourly Product Roles Crawl + Notify
 
 # Hourly schedule as in role-radar (the software-engineer crawler). Times are UTC; GitHub
-# cron has no DST. The 20:19 UTC run also sends the daily 24h summary: about 21:00
-# Amsterdam time in winter (CET), 22:00 in summer (CEST).
+# cron has no DST. Daily 24h summary: 20:30 Amsterdam time, sent by whichever run is
+# due (see the daily step), not by a fixed cron.
 #
 # Required GitHub Secrets:
 #   GMAIL_APP_PASSWORD  — App password for puneetjakhar1996@gmail.com
@@ -14,7 +14,7 @@ on:
   schedule:
     - cron: '19 6-19 * * *'        # hourly through the day, offset :19: new roles email
     - cron: '19 22 * * *'          # late evening: new roles email
-    - cron: '19 20 * * *'          # ~21:00 Amsterdam (CET): new roles email + daily 24h summary
+    - cron: '19 20 * * *'          # ~21:00 Amsterdam (CET): new roles email
   workflow_dispatch:
     inputs:
       daily:
@@ -93,11 +93,17 @@ jobs:
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
           DASHBOARD_URL: https://puneetjakhar.github.io/vanshika-nl-jobs-dashboard/
 
-      - name: Send daily 24h summary (20:19 UTC = ~21:00 Amsterdam in winter)
-        if: >
-          github.event.schedule == '19 20 * * *' ||
-          (github.event_name == 'workflow_dispatch' && github.event.inputs.daily == 'true')
-        run: python notify.py --daily
+      # Daily 24h summary at 20:30 Amsterdam time (DST-aware, see notify.py daily_if_due).
+      # Every run checks: the ~20:00 run waits until 20:30 and sends; if that run is missing,
+      # the next run that evening sends it. daily_sent.json stops a second send.
+      # Manual dispatch with daily=true sends immediately.
+      - name: Send daily 24h summary (20:30 Amsterdam time)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.daily }}" = "true" ]; then
+            python notify.py --daily
+          else
+            python notify.py --daily-if-due
+          fi
         env:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -117,7 +123,7 @@ jobs:
         run: |
           git config user.email "github-actions@github.com"
           git config user.name "GitHub Actions"
-          git add crawled_internships.json linkedin_jobs.json job-search.html seen_jobs.json score_cache.json score_notes.json autoapply.html || true
+          git add crawled_internships.json linkedin_jobs.json job-search.html seen_jobs.json score_cache.json score_notes.json daily_sent.json autoapply.html || true
           git diff --staged --quiet || git commit -m "chore: job data $(date -u +%Y-%m-%dT%H:%M)Z"
           git pull --no-rebase -X ours --no-edit origin main
           git push
