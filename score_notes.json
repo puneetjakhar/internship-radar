@@ -3053,5 +3053,50 @@
   "fit": "Domain match, analytical background",
   "gap": "No Dutch, no PM track record",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498677814": {
+  "fit": "AI product context suits analytical background.",
+  "gap": "Requires senior experience she does not possess.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010347294402": {
+  "fit": "Matches desired role, location, and seniority.",
+  "gap": "Lacks professional product experience and domain context.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499839268": {
+  "fit": "Rotterdam location, Product Owner post-MBA fit",
+  "gap": "No description, potential domain gap in EdTech",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010347853795": {
+  "fit": "Operations background and standard PM title match",
+  "gap": "Physical manufacturing product, far from Rotterdam",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010347892047": {
+  "fit": "Operations background in heavy industry context",
+  "gap": "Dutch title implies fluent Dutch requirement",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499866740": {
+  "fit": "Tech role in Amsterdam",
+  "gap": "Requires executive product leadership experience",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499876645": {
+  "fit": "Matches desired title and post-MBA level",
+  "gap": "No description; Borgesius is a bakery business",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010347222501": {
+  "fit": "Product Manager title in the Netherlands",
+  "gap": "Likely physical retail products, lacks job description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010334294194": {
+  "fit": "Location match, strong analytical background",
+  "gap": "Requires senior PM experience and banking domain",
+  "by": "gemini-3.5-flash"
  }
 }
