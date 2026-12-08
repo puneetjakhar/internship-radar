@@ -2828,5 +2828,10 @@
   "fit": "Matches domain (energy/industrial/operations) and technical background.",
   "gap": "Lack of specific hardware/firmware PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=dc6d97f708098c59": {
+  "fit": "energy-tech domain, analytical background",
+  "gap": "limited PM/shipping experience",
+  "by": "groq gpt-oss-120b"
  }
 }
