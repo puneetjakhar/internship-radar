@@ -3313,5 +3313,90 @@
   "fit": "Matches functional Product Owner title and domain.",
   "gap": "Likely requires Dutch language skills.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/186256": {
+  "fit": "MBA, product club, relevant domain",
+  "gap": "No full product manager experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499030577": {
+  "fit": "Strong transferable skills for PO role",
+  "gap": "Too senior; retail loyalty domain mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496484348": {
+  "fit": "Strong analytical background fits BA function.",
+  "gap": "Not a product role; KYC is domain-mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498692302": {
+  "fit": "Matches analytical background and professional experience level.",
+  "gap": "Not a product role; senior BA seniority.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4481482231": {
+  "fit": "Operational background aligns with industrial service products.",
+  "gap": "Lacks full-time product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=6c4026035eacf686": {
+  "fit": "Matches her industrial/engineering background.",
+  "gap": "Not a tech PM role; requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499405992": {
+  "fit": "Physical product domain match with energy/infrastructure",
+  "gap": "Likely focused on physical hardware, not software",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485006282": {
+  "fit": "Matches operations background and industrial domain.",
+  "gap": "Role is operational program management, not product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494651600": {
+  "fit": "Aligns with operational background and program management",
+  "gap": "Likely not a core Product Management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492559735": {
+  "fit": "Matches operational leadership and coordination skills.",
+  "gap": "Not a core product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497436273": {
+  "fit": "Operational background aligns with industrial tech domain.",
+  "gap": "Title is BA, not Product Management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500012172": {
+  "fit": "Operational, industrial background aligns with Mammoet.",
+  "gap": "Pure finance role, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495988154": {
+  "fit": "Strong quantitative background aligns with analyst roles.",
+  "gap": "Senior title, finance domain, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496594380": {
+  "fit": "Matches analytical background and industry domain.",
+  "gap": "Lacks specific software product shipping experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495925681": {
+  "fit": "Operations background matches retail business analysis well.",
+  "gap": "Not a core tech product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492706244": {
+  "fit": "Operations background aligns with DHL business processes.",
+  "gap": "Role is not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4475239390": {
+  "fit": "Strong quantitative background; local to Rotterdam.",
+  "gap": "Role is business analysis, not product management.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
