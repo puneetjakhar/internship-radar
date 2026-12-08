@@ -2833,5 +2833,10 @@
   "fit": "energy-tech domain, analytical background",
   "gap": "limited PM/shipping experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492906432": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "No proven product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
