@@ -133,18 +133,6 @@
   },
   {
     "company": "Adyen N.V.",
-    "job_title": "Strategy and Program Manager",
-    "location": "Amsterdam, Netherlands",
-    "careers_url": "https://careers.adyen.com",
-    "job_url": "https://job-boards.greenhouse.io/adyen/jobs/8334748",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": "2026-11-06",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp; For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role We\u2019re looking for a Strategy &amp; Program Manager to help shape the future of Adyen\u2019s Global Operations. You\u2019ll sit within the Strategy &amp; Execution team and work across our core operational domains: Support, Professional Services, and Merchant Operations. This role is for a strategic operator who connects commercial ambition, technical innovation, and operational delivery. You won\u2019t be tracking tasks. You\u2019ll be taking on the hardest, least-defined problems in the organization and turning them into structures that work at scale. Your focus will shift as priorities shift, so expect a broad scope and an environment that keeps changing. Your mission is to make sure that as Adyen grows, our operational engine becomes more powerful, effective, and agile. What you\u2019ll do Solve high-complexity, systemic challenges: Take on high-stakes, ambiguous projects where no playbook exists. You\u2019ll create the structure, define the \u201cwhy,\u201d and drive the \u201chow,\u201d taking undefined concepts from zero to scalable reality. Design for the end-to-end customer lifecycle: Make sure a commercial idea translates into seamless Merchant Ops onboarding, a smooth Professional Services implementation, and world-class Support. You design for the customer experience and for the effectiveness of our internal teams. Unblock the organization: Identify process debt and technical roadblocks that slow us down, and replace them with scalable, automated, or simplified workflows. Connect global pillars: Act as the link between Adyen\u2019s global product pillars and our operational domains, so our operations are ready before new products launch. Steer with data: Use performance metrics as a roadmap for action. Spot friction early and use data-led diagnostics to guide the organization toward better ways of working. Build AI into how we work: Go beyond adopting third-party tools. Re-engineer our processes, tooling, and ways of working so we scale through intelligence rather than complexity. Who you are A strategic operator with 5+ years of experience in strategy consulting, tech strategy, business operations, program management, or operations in a high-growth environment. You\u2019ve taken complex, messy programs from concept to delivery without letting the ball drop. A systems thinker who looks beyond the immediate task to platform dependencies and technical tr",
-    "notes": "Dept: Strategy & Execution. Via Greenhouse board."
-  },
-  {
-    "company": "Adyen N.V.",
     "job_title": "Vice President of Product Management, In Store Experience",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://careers.adyen.com",
@@ -262,61 +250,6 @@
     "date_posted": "2026-10-29",
     "description": "&nbsp; Flow Traders runs on data. Trading, research, finance, and operations all depend on reliable numbers and a clear understanding of what those numbers mean. Today, business teams bring questions and project ideas to our BI and FP&amp;A specialists, but there is a gap between business intent and the specific, measurable requirements needed to deliver effective solutions. This can result in projects starting without a clear definition of ROI and KPIs lacking clear business ownership. As a Senior Business Analyst, you will bridge this gap by translating business needs into actionable requirements, challenging business cases before they become projects, and establishing clear KPI definitions and ownership. You will work closely with business stakeholders, project management, BI, and FP&amp;A to ensure initiatives are properly defined, prioritized, and measured against their expected returns. This is an advisory role where you will act as an internal consultant, expected to form independent views, challenge weak reasoning, and drive decisions with senior stakeholders. Rather than building pipelines or dashboards yourself, you will focus on the frameworks, requirements, and processes that enable analytics and data engineers to deliver effective solutions. Your work will help establish accountability for business metrics, improve project prioritization, and ensure technical teams can focus on delivery rather than requirements discovery. What you will do Translate business intent into requirements. Work with business teams to understand the decisions behind their requests and translate ambiguous questions into clear, testable requirements that analytics and data engineers can build from independently. Prioritize business requests. Evaluate incoming requests based on their expected value and required effort, challenging or rejecting initiatives that lack sufficient justification. Define and track project ROI. Collaborate with project management to establish expected returns and measurement frameworks before projects begin. Challenge business cases with unclear, unattributable, or overlapping benefits and track realized versus projected outcomes after delivery. Establish KPI definitions and ownership. Facilitate discussions with business stakeholders to define metrics, their underlying data, and the decisions they support. Secure formal sign-off from named business owners and conduct recurring reviews to keep definitions relevant. Drive alignment across departments. Resolve conflicting metric definitions between business teams, establish consistency, and escalate disagreements where alignment cannot be reached. Bridge business, BI, and FP&amp;A. Act as the central point of translation between departmental business questions and reporting requirements, ensuring stakeholders understand the origins and meaning of their data. Improve reporting effectiveness. Identify and consolidate reporting that no longer supports business decisions, reducing unnecessar",
     "notes": "Dept: Data. Via Greenhouse board."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Senior Product Manager ING Wonen",
-    "location": "HBP (Amsterdam - Haarlerbergpark)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/HBP-Amsterdam---Haarlerbergpark/Senior-Product-Manager-ING-Wonen_REQ-10124287-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Customer Journey Expert / Product manager",
-    "location": "HBP (Amsterdam - Haarlerbergpark)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/HBP-Amsterdam---Haarlerbergpark/Customer-Journey-Expert---Product-manager_REQ-10124498-2",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Domain Lead Payments",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/Product-Domain-Lead-Payments_REQ-10124608",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "BMG Head of Commercial Product Management",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "Philips Electronics Nederland B.V.",
-    "job_title": "Senior Global Product Manager",
-    "location": "Amsterdam",
-    "careers_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
-    "job_url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Senior-Global-Product-Manager_596309-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
   },
   {
     "company": "Signify Netherlands B.V.",
@@ -482,7 +415,7 @@
     "visa_support": null,
     "relocation_support": null,
     "date_posted": "2026-11-06",
-    "description": "Jobs at bol - Working at bol Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login ENG Nederlands English Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login Nederlands English Whatever you're looking for find it at bol Building the future of retail together For example: | Filters 63 jobs found Commerce Intern Stagiair Customer & Partner Insights Bachelor / Master 550 Utrecht Student De stem van onze klanten en partners Product User Experience Senior Product Designer \u2013 Agentic Shopping Bachelor / Master 6.200-7.600 Utrecht 7-10 year Hoe zetten we AI in om winkelen bij bol \u00e9cht nuttig en vertrouwd te laten voelen? Marketing Marketing Media Manager Bachelor / Master 5.000-6.000 Utrecht 7-10 year Bouw met slimme mediakeuzes aan een sterker bol-merk Data & Analytics Data Analysis Marketing Intelligence Analyst Bachelor / Master 4.300-5.100 Utrecht 4-7 year Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen? People& Leadership Manager Fraud Detection & Investigations Bachelor / Master 6.200-7.600 Utrecht 7-10 year Bouwen aan een veilige en betrouwbare handelsomgeving voor miljoenen klanten en partners van bol Can't find the perfect job yet? Our jobalert lets you know when there is a fitting match for you. Sign-up People& Intern Stage Facility Management - Workplace Operations Bachelor 550 Utrecht Student Breng verspreide informatie samen en bouw mee aan de basis van onze facilitaire dienstverlening. Product User Experience Senior Product Designer - Marketing & Advertising Audiences Bachelor / Master 6.200-7.600 Utrecht 4-10 year Helping advertisers reach the right audience to maximise campaign impact while creating a relevant experience for our consumers Commerce Commercial Expertise Campaign Specialist Advertising - Onboarding Bachelor / Master 3.700-4.450 Utrecht 1-4 year Combineer commercie, data en AI om advertisinggroei te realiseren en adverteerders op schaal succesvoller te maken. Finance & Business Support Subject Matter Expertise Recruitment Co\u00f6rdinator Customer & Partner Service Bachelor / Master 3.370-4.200 Utrecht 1-4 year Samen bouwen aan een recruitmentproces dat net zo sterk is als onze service People& Subject Matter Expertise Organisation Effectiveness Expert Bachelor / Master 6.100-7.600 Utrecht 7-10 year Impact accelerator for bol and its 2,900 employees 1 2 3 \u2026 7 FAQ Contact Privacy Cookies \u00a9 1999 - 2026",
+    "description": "Jobs at bol - Working at bol Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login ENG Nederlands English Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login Nederlands English Whatever you're looking for find it at bol Building the future of retail together For example: | Filters 62 jobs found Commerce Intern Stagiair Customer & Partner Insights Bachelor / Master 550 Utrecht Student De stem van onze klanten en partners Product User Experience Senior Product Designer \u2013 Agentic Shopping Bachelor / Master 6.200-7.600 Utrecht 7-10 year Hoe zetten we AI in om winkelen bij bol \u00e9cht nuttig en vertrouwd te laten voelen? Marketing Marketing Media Manager Bachelor / Master 5.000-6.000 Utrecht 7-10 year Bouw met slimme mediakeuzes aan een sterker bol-merk Data & Analytics Data Analysis Marketing Intelligence Analyst Bachelor / Master 4.300-5.100 Utrecht 4-7 year Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen? People& Leadership Manager Fraud Detection & Investigations Bachelor / Master 6.200-7.600 Utrecht 7-10 year Bouwen aan een veilige en betrouwbare handelsomgeving voor miljoenen klanten en partners van bol Can't find the perfect job yet? Our jobalert lets you know when there is a fitting match for you. Sign-up People& Intern Stage Facility Management - Workplace Operations Bachelor 550 Utrecht Student Breng verspreide informatie samen en bouw mee aan de basis van onze facilitaire dienstverlening. Product User Experience Senior Product Designer - Marketing & Advertising Audiences Bachelor / Master 6.200-7.600 Utrecht 4-10 year Helping advertisers reach the right audience to maximise campaign impact while creating a relevant experience for our consumers Commerce Commercial Expertise Campaign Specialist Advertising - Onboarding Bachelor / Master 3.700-4.450 Utrecht 1-4 year Combineer commercie, data en AI om advertisinggroei te realiseren en adverteerders op schaal succesvoller te maken. Finance & Business Support Subject Matter Expertise Recruitment Co\u00f6rdinator Customer & Partner Service Bachelor / Master 3.370-4.200 Utrecht 1-4 year Samen bouwen aan een recruitmentproces dat net zo sterk is als onze service People& Subject Matter Expertise Organisation Effectiveness Expert Bachelor / Master 6.100-7.600 Utrecht 7-10 year Impact accelerator for bol and its 2,900 employees 1 2 3 \u2026 7 FAQ Contact Privacy Cookies \u00a9 1999 - 2026",
     "notes": "Dept: Product. Via Greenhouse board."
   },
   {
@@ -688,6 +621,17 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Rockwell Automation B.V.",
+    "job_title": "Business Operations Program Manager - IPP",
+    "location": "3 Locations",
+    "careers_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
+    "job_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Business-Operations-Program-Manager---IPP_R26-8103",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "HelloFresh Netherlands B.V.",

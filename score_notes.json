@@ -3028,5 +3028,30 @@
   "fit": "Matches operational/strategy background and location.",
   "gap": "Likely not a product role; operational focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499830951": {
+  "fit": "MBA, product leadership, analytical background",
+  "gap": "Limited full‑time product ownership experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499855681": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "insufficient senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496703711": {
+  "fit": "Domain match, MBA, analytical background",
+  "gap": "No proven product shipping, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498445687": {
+  "fit": "entry-level, MBA, relevant domain",
+  "gap": "no full-time product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495283653": {
+  "fit": "Domain match, analytical background",
+  "gap": "No Dutch, no PM track record",
+  "by": "groq gpt-oss-120b"
  }
 }
