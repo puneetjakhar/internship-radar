@@ -2868,5 +2868,20 @@
   "fit": "entry-level PM, Netherlands",
   "gap": "no prior full-time product role",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4493657225": {
+  "fit": "Good role match for transition.",
+  "gap": "Dutch language requirement often high at Topicus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4491843179": {
+  "fit": "Product Owner role aligns with career pivot.",
+  "gap": "Dutch language proficiency likely required for healthcare.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496851072": {
+  "fit": "Matches pivot to product-centric roles.",
+  "gap": "Lacks dedicated software product shipping experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
