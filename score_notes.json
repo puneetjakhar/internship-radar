@@ -3523,5 +3523,35 @@
   "fit": "Matches potential domain interest in educational tech.",
   "gap": "Requires senior experience she does not possess.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499876827": {
+  "fit": "Limited product relevance",
+  "gap": "Not product management role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4486268190": {
+  "fit": "Matches PM title and Dutch location.",
+  "gap": "Scope is unclear; may require enterprise experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1009074555715": {
+  "fit": "Matches PM profile, tech-focused firm, local Netherlands",
+  "gap": "Lacks specific, multi-year full-time PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010341446137": {
+  "fit": "domain mismatch",
+  "gap": "physical product, no digital",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010328637994": {
+  "fit": "analytical, mobility domain edge",
+  "gap": "lack of Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010345118838": {
+  "fit": "domain mismatch, no digital product",
+  "gap": "lacks food product experience",
+  "by": "groq gpt-oss-120b"
  }
 }
