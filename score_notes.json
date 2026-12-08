@@ -3453,5 +3453,40 @@
   "fit": "Matches her prior operational program management experience.",
   "gap": "Not a product management role; lacks scope.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=38e23cac39253867": {
+  "fit": "Hardware domain alignment with her technical background.",
+  "gap": "Hardware product marketing focus, not software product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495314792": {
+  "fit": "Finance domain, product ownership",
+  "gap": "Limited finance product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495524252": {
+  "fit": "Matches Product Owner role for transition.",
+  "gap": "Heavy data/domain focus, Dutch location issues.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4472520993": {
+  "fit": "AI role, no coding experience",
+  "gap": "lacks coding, technical depth",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499029359": {
+  "fit": "Low-level product exposure in Netherlands.",
+  "gap": "Sales-focused, non-strategic, lacks technical product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485530867": {
+  "fit": "Strong quantitative background and analytical mindset.",
+  "gap": "Requires deep hands-on coding and software engineering.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495769908": {
+  "fit": "Strong quantitative and analytical background.",
+  "gap": "Role typically requires actual software engineering skills.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
