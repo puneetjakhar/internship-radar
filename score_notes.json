@@ -3148,5 +3148,60 @@
   "fit": "Analytical MBA, mapping domain, leadership",
   "gap": "Lacks Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499866942": {
+  "fit": "Mobility/maps domain, MBA leadership",
+  "gap": "No proven product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500010969": {
+  "fit": "operations-heavy logistics domain",
+  "gap": "no program‑management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=e6769759923b029d": {
+  "fit": "Strong operations and project management background.",
+  "gap": "Non-digital, food-product role; poor career alignment.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500026335": {
+  "fit": "Strong academic background and analytical capabilities.",
+  "gap": "Lacks required seniority and PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=957964252c268896": {
+  "fit": "domain overlap, process expertise",
+  "gap": "no PLM experience, not product manager",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495035662": {
+  "fit": "Domain alignment, MBA, analytical background",
+  "gap": "Limited PM experience, no Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497508363": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "Lacks AI experience, limited Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8179443": {
+  "fit": "Domain edge: mobility/maps, operations",
+  "gap": "Lacks senior PM experience, technical depth",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496653337": {
+  "fit": "Relevant analytical background and product interest.",
+  "gap": "Lack of real estate/proptech domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497685069": {
+  "fit": "No direct match, technical domain mismatch.",
+  "gap": "Requires coding skills and engineering expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4459965359": {
+  "fit": "Strong operational and stakeholder management background.",
+  "gap": "Title is too senior for MBA intern.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
