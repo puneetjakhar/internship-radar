@@ -3488,5 +3488,40 @@
   "fit": "Strong quantitative and analytical background.",
   "gap": "Role typically requires actual software engineering skills.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010348176365": {
+  "fit": "MBA, analytical background, relevant domain",
+  "gap": "No proven product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010348479476": {
+  "fit": "PM title matches entry-level aspirations",
+  "gap": "Hardware/Consumer focus lacks digital product depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010335434587": {
+  "fit": "Matches domain interest in industrial/physical operations.",
+  "gap": "Likely physical product management, not software PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010346894016": {
+  "fit": "Strong engineering background, AI/technical product relevance.",
+  "gap": "Lacks specific, multi-year AI PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010343096623": {
+  "fit": "Operations/Strategy background transfers to portfolio management.",
+  "gap": "Physical goods role, lacks digital/tech product focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010323333633": {
+  "fit": "Product title aligns with career pivots",
+  "gap": "No description implies potential role mismatch",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010344946365": {
+  "fit": "Matches potential domain interest in educational tech.",
+  "gap": "Requires senior experience she does not possess.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
