@@ -3398,5 +3398,60 @@
   "fit": "Strong quantitative background; local to Rotterdam.",
   "gap": "Role is business analysis, not product management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4478391644": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "No full-time product manager experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479866119": {
+  "fit": "Matches industrial/operations engineering domain expertise.",
+  "gap": "Likely physical hardware, lacks digital software focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492004408": {
+  "fit": "Strong match for industrial/operations product management.",
+  "gap": "Likely focused on physical/mechanical hardware, not tech.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4483309428": {
+  "fit": "Strong operational and engineering background fits Thales",
+  "gap": "No specific description available to confirm seniority",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4456779456": {
+  "fit": "domain‑energy, mobility edge",
+  "gap": "lacks senior product leadership",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494123930": {
+  "fit": "Strong operational background, technical analytical base.",
+  "gap": "Lacks specific medical device/regulated industry experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497464612": {
+  "fit": "Leverages operational background and program coordination skills.",
+  "gap": "Title lacks specific seniority; limited PM software experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494122875": {
+  "fit": "Domain edge, leadership experience",
+  "gap": "No proven PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492141939": {
+  "fit": "Strategy and program management experience aligns well.",
+  "gap": "Not a product role; likely senior-level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495717313": {
+  "fit": "domain edge, MBA",
+  "gap": "lacks program management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498162489": {
+  "fit": "Matches her prior operational program management experience.",
+  "gap": "Not a product management role; lacks scope.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
