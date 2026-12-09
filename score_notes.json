@@ -4063,5 +4063,15 @@
   "fit": "MBA, analytical, domain relevance",
   "gap": "Lacks proven product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500404021": {
+  "fit": "Pharmaceutical/Health domain matches her industrial background.",
+  "gap": "Extremely senior; candidate is entry-level PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499376807": {
+  "fit": "Strong academic background and relevant MBA network.",
+  "gap": "Lacks required 5+ years of PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
