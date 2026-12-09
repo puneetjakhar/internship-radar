@@ -3618,5 +3618,35 @@
   "fit": "Product management title and business strategy focus.",
   "gap": "Physical retail, unrelated domain, requires deep experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=be986152323bf146": {
+  "fit": "Finance ops, analytical background",
+  "gap": "Limited RPA/BA experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8245953": {
+  "fit": "MBA, analytical, stakeholder management",
+  "gap": "no PM track record, limited payments domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494435180": {
+  "fit": "MBA strategy background",
+  "gap": "No proven product lead experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499001618": {
+  "fit": "domain edge, no coding",
+  "gap": "lacks required technical coding skills",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4495834116": {
+  "fit": "Domain edge, analytical background",
+  "gap": "Lacks AI coding, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4383172010": {
+  "fit": "Domain edge low",
+  "gap": "No coding skills",
+  "by": "groq gpt-oss-120b"
  }
 }
