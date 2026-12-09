@@ -3918,5 +3918,110 @@
   "fit": "energy/transport domain relevance",
   "gap": "no full‑time product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=b4898367b6c0e223": {
+  "fit": "Strong operations and domain relevance",
+  "gap": "No proven product ownership track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349361505": {
+  "fit": "Matches operations-heavy background and MBA profile",
+  "gap": "Missing hands-on software product delivery experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010347087590": {
+  "fit": "Matches career level and energy/industrial domain edge.",
+  "gap": "None",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349357957": {
+  "fit": "Operational background aligns with warehouse domain",
+  "gap": "She seeks full-time, this is interim contract",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497992078": {
+  "fit": "Matches energy domain and operational strategy experience.",
+  "gap": "Likely too senior; leans towards management/strategy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fb2152879d97f867": {
+  "fit": "High alignment with operational, supply chain background.",
+  "gap": "Requires warehouse domain expertise and stakeholder management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010334767258": {
+  "fit": "Domain knowledge is irrelevant; seniority mismatch.",
+  "gap": "Requires significantly more product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010342057345": {
+  "fit": "Matches professional maturity and analytical background",
+  "gap": "Significant seniority mismatch; requires deep PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010330931902": {
+  "fit": "None, title is significantly too senior.",
+  "gap": "She lacks the 7+ years PM leadership.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010325220067": {
+  "fit": "Matches operational background and technical aptitude.",
+  "gap": "Requires significant seniority and specialized security experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010333940859": {
+  "fit": "Matches analytical background and program management skill.",
+  "gap": "Not a core product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010326128305": {
+  "fit": "Strong consulting and analytical background.",
+  "gap": "Consulting focus, not product management; insurance domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010329861664": {
+  "fit": "Relevant operational experience, Rotterdam-based role",
+  "gap": "ERP focus lacks product innovation/strategy depth",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010346515450": {
+  "fit": "Product owner role aligns with career pivot.",
+  "gap": "Language barrier (Dutch required) and domain mismatch.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010345320011": {
+  "fit": "None; role level is far too senior.",
+  "gap": "Requires seasoned product leadership experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010337687857": {
+  "fit": "Domain focus on infrastructure/data",
+  "gap": "Language requirement, seniority level, lacks infra experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4495701590": {
+  "fit": "Matches operations-heavy and mission-driven background.",
+  "gap": "Likely requires fluent Dutch for NGO operations.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010330704260": {
+  "fit": "None; she seeks tech PM roles.",
+  "gap": "This is a pharmaceutical sales role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498158786": {
+  "fit": "Matches tech product context, Amsterdam location.",
+  "gap": "She lacks the required senior PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010344160223": {
+  "fit": "Matches career transition to Product Owner role.",
+  "gap": "Lack of full-time product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4420972781": {
+  "fit": "Matches operational background and project management experience.",
+  "gap": "Senior title mismatch; role is project-focused, not product.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
