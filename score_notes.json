@@ -3668,5 +3668,50 @@
   "fit": "MBA, analytical, some fintech exposure",
   "gap": "No full‑time PM experience, no Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499315583": {
+  "fit": "Matches consulting and business analysis background",
+  "gap": "Lack of Senior-level product management experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=bf6af9360baccffb": {
+  "fit": "Analytical role near product and operations",
+  "gap": "Dutch language posting and deep compliance requirements",
+  "by": "gemini-3.5-flash"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Medior-Business-Analyst-Tech4Ops_JR_00148483": {
+  "fit": "business analyst, not product",
+  "gap": "lacks product focus, Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/Senior-Product-Manager--Data-Platform_R0059110": {
+  "fit": "Product role in the Netherlands",
+  "gap": "Requires senior PM experience she lacks",
+  "by": "gemini-3.5-flash"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Manager-EU-Cloud-Platform_JR_00147977-1": {
+  "fit": "Strong quantitative/analytical MBA background.",
+  "gap": "Lack of deep cloud/platform engineering experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Lead-Business-Analyst---Tech4Ops_JR_00148319": {
+  "fit": "Operations background matches banking internal tech operations",
+  "gap": "Too senior, not a product manager role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499243575": {
+  "fit": "Matches desired role, domain, and location",
+  "gap": "Lack of full-time product management experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-Adherence_JR_00146784-1": {
+  "fit": "Domain aligns with mobility/maps",
+  "gap": "Limited Dutch, no full product manager track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Manager---Software-Delivery-Platform_JR_00146722": {
+  "fit": "Post-MBA tech PM role in Netherlands",
+  "gap": "Requires deep developer tooling and platform knowledge",
+  "by": "gemini-3.5-flash"
  }
 }
