@@ -4053,5 +4053,15 @@
   "fit": "Good match for post-MBA Product Owner role",
   "gap": "No description to verify required experience level",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497412587": {
+  "fit": "MBA, ops experience, analytical",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500401759": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Lacks proven product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
