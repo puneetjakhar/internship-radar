@@ -3573,5 +3573,15 @@
   "fit": "Program management aligns with operational background",
   "gap": "Too senior; not a core PM role",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498173597": {
+  "fit": "MBA, analytical, domain expertise",
+  "gap": "lacks senior product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=993572c63a07d82e": {
+  "fit": "low domain, limited PO experience",
+  "gap": "no proven PO, lacks architecture background",
+  "by": "groq gpt-oss-120b"
  }
 }
