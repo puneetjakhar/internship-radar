@@ -4023,5 +4023,35 @@
   "fit": "Matches operational background and project management experience.",
   "gap": "Senior title mismatch; role is project-focused, not product.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500404658": {
+  "fit": "Matches PM role title and geography",
+  "gap": "Lack of full-time PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=5242436af9a8316e": {
+  "fit": "analytical, finance background",
+  "gap": "no product mgmt, hospitality, Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499346558": {
+  "fit": "Digital workplace role aligns with operational background.",
+  "gap": "Too senior; she lacks core PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496702488": {
+  "fit": "MBA, analytical, leadership",
+  "gap": "No Odoo/ERP product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494209609": {
+  "fit": "Mobility/operations domain aligns",
+  "gap": "Fluent Dutch required",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496330520": {
+  "fit": "Good match for post-MBA Product Owner role",
+  "gap": "No description to verify required experience level",
+  "by": "gemini-3.5-flash"
  }
 }
