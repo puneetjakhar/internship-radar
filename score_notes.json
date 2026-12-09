@@ -3788,5 +3788,20 @@
   "fit": "Matches pivot to product execution well.",
   "gap": "Breda location; lacks full PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500230852": {
+  "fit": "Strong analytical skills and engineering background",
+  "gap": "Senior IT BA role, not PM track",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499338764": {
+  "fit": "Matches operations and industrial domain background",
+  "gap": "Not a software product management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497511427": {
+  "fit": "Matches Product Owner track in Netherlands",
+  "gap": "Too senior; asks for Senior PO experience",
+  "by": "gemini-3.5-flash"
  }
 }
