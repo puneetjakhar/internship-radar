@@ -4223,5 +4223,20 @@
   "fit": "Government digital infrastructure aligns with operational background.",
   "gap": "Likely requires fluent Dutch and public sector experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=fe6ffa4dbcc5b3c8": {
+  "fit": "No match; extreme seniority gap.",
+  "gap": "Requires 15+ years of industry leadership.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/United-States-of-America---Remote-Based-United-States/Senior-Forward-Deployed-UX-Designer--Nashville--TN-_590807": {
+  "fit": "None; candidate seeks PM, not UX design.",
+  "gap": "Wrong role, location outside NL, senior level.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489512683": {
+  "fit": "Matches operational experience and analytical/technical background.",
+  "gap": "Lacks specific software/physical security TPM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
