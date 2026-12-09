@@ -3853,5 +3853,15 @@
   "fit": "none",
   "gap": "no coding skills",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499359321": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "No proven product track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://careers.bol.com/en/job/product-manager-purchase-execution/": {
+  "fit": "Operations background fits purchase execution domain well",
+  "gap": "Requires 4-7 years of prior PM experience",
+  "by": "gemini-3.5-flash"
  }
 }
