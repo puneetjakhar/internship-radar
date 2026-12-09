@@ -3763,5 +3763,30 @@
   "fit": "Engineering and analytical background is relevant.",
   "gap": "Requires coding skills and non-product role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4477033231": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "lacks senior product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496339175": {
+  "fit": "No product fit for entry-level candidate.",
+  "gap": "Role requires significant senior product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494823861": {
+  "fit": "Matches career transition into product management.",
+  "gap": "Lacks specific, multi-year full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4473278180": {
+  "fit": "Domain energy & mobility experience",
+  "gap": "Insufficient senior product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490834205": {
+  "fit": "Matches pivot to product execution well.",
+  "gap": "Breda location; lacks full PM experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
