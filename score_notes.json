@@ -3563,5 +3563,15 @@
   "fit": "Product Owner, entry-level",
   "gap": "No Dutch fluency",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=a8679e81298d48a8": {
+  "fit": "Product management, analytical background",
+  "gap": "Limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://wd3.myworkdaysite.com/recruiting/takeaway/JET-ECS-R/job/Netherlands-Scoober-Office/Senior-Program-Manager_R_054312/apply": {
+  "fit": "Program management aligns with operational background",
+  "gap": "Too senior; not a core PM role",
+  "by": "gemini-3.1-flash-lite"
  }
 }
