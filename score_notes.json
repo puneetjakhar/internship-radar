@@ -3733,5 +3733,35 @@
   "fit": "Product management title in the Netherlands",
   "gap": "Title in Dutch; likely requires Dutch fluency",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492030231": {
+  "fit": "Industrial service product, analytical background",
+  "gap": "Limited product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4464119057": {
+  "fit": "Matches desired role type and location.",
+  "gap": "No description makes seniority assessment uncertain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4480972623": {
+  "fit": "Operations background translates well to physical products",
+  "gap": "Role is for physical goods, not tech",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489276450": {
+  "fit": "domain edge, analytical background",
+  "gap": "requires coding, strong Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4479847331": {
+  "fit": "Client-facing, business-technical intersection.",
+  "gap": "Requires coding skills; engineering role, not product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494386333": {
+  "fit": "Engineering and analytical background is relevant.",
+  "gap": "Requires coding skills and non-product role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }

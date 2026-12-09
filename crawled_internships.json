@@ -85,18 +85,6 @@
   },
   {
     "company": "Adyen N.V.",
-    "job_title": "Senior Product Manager - Banking Networks Global",
-    "location": "Amsterdam, Netherlands",
-    "careers_url": "https://careers.adyen.com",
-    "job_url": "https://job-boards.greenhouse.io/adyen/jobs/8060230",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": "2026-07-16",
-    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp; For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Product Manager, Banking Networks Adyen is a truly global company that processes billions in payments annually. Adyen's value goes beyond Ecommerce and In-Person payments with a broad offering of embedded payments and financial services like issuing, bank accounts, and capital; facilitated by Adyen's global banking licenses. Behind every one of these products sits a critical dependency: reliable, direct connectivity to the world's banking infrastructure. We are looking for a Senior Product Manager to lead and scale our global Banking Networks capabilities. You will lead the Banking Networks team responsible for integrating with banking partners worldwide, including banks, clearing houses, payment rails and providers (excluding North America, which is owned by a dedicated regional team). This role sits at the core of Adyen's financial products, owning the end-to-end processing of banking transactions across a wide variety of market infrastructures and use cases. You will build and maintain best-in-class banking connectivity that our financial products depend on, from local scheme integrations to real-time payment rails. You will work closely with Banking Products, Payouts, Payments, Merchant Finance, Accounting, Compliance, Legal, Risk, Commercial, and Operational teams, as well as customers, to understand their needs and translate them into product enhancements together with the development team. What you'll do Set Vision &amp; Strategy Define Long-Term Strategy: Define and own the long-term vision and strategy for Adyen's global banking network, grounded in customer value and measurable business impact. Translate Strategy into Roadmap: Translate market infrastructure opportunities and regulatory requirements into clear priorities, actionable roadmaps, and success metrics. Simplify Ambiguity: Simplify a complex, fragmented space of local schemes, clearing houses, and payment rails by defining clear, actionable integration and capability use cases alongside your engineering and commercial teams. Own Product Lifecycle: Lead the end-to-end product lifecycle for banking network integrations and the underlying banking capabilities. Lead Through Influence Act as Product Authority: Operate as the primary product authority for global banking networks across Adyen. Subject Matter Expertise: Serve as a subject matte",
-    "notes": "Dept: Product Management. Via Greenhouse board."
-  },
-  {
-    "company": "Adyen N.V.",
     "job_title": "Senior Product Manager - Domestic Card Schemes",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://careers.adyen.com",
@@ -454,42 +442,6 @@
     "date_posted": null,
     "description": "",
     "notes": "Via Picnic RSC slug extraction."
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Controllers-Product Controllers-Senior Analyst- Bengaluru\nBengaluru\u00b7India\n\u00b7Senior Analyst",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/189852",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Controllers-Product Controllers- Snr Analyst- Bengaluru\nBengaluru\u00b7India\n\u00b7Senior Analyst",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/185869",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Human Capital Management-Associate-Product Management -Bengaluru\nBengaluru\u00b7India\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/190516",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
   },
   {
     "company": "Netlight",
