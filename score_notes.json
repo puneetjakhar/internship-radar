@@ -4093,5 +4093,135 @@
   "fit": "Analytical background aligns with BA core skills",
   "gap": "Title is senior; lacks direct product experience",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349423819": {
+  "fit": "analytical quantitative background",
+  "gap": "lacks product focus, finance domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/bolcomen/jobs/8963458002": {
+  "fit": "Relevant product title and Dutch e-commerce domain",
+  "gap": "Requires specific internal e-commerce process experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010348927845": {
+  "fit": "Matches analytical background and entry-level requirement.",
+  "gap": "Role is business analysis, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497424397": {
+  "fit": "Matches operational/engineering mindset; relevant sector experience.",
+  "gap": "Hardware/medical focus; lacks specific domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010348736517": {
+  "fit": "Matches functional title, located in Netherlands.",
+  "gap": "Physical goods role, lacks digital product focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500453458": {
+  "fit": "Matches operational/stakeholder management background",
+  "gap": "Marketing focused, not core tech product management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497987600": {
+  "fit": "Product management title aligns with career pivot.",
+  "gap": "Physical medical product, not a tech role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010329937525": {
+  "fit": "Relevant analytical background and product interest.",
+  "gap": "Lack of direct software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010348123381": {
+  "fit": "Operational experience mirrors her industrial background.",
+  "gap": "Not a software product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010344090002": {
+  "fit": "Strong quantitative and analytical engineering background.",
+  "gap": "Role is ERP/CRM-focused, not core product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010342057334": {
+  "fit": "Strong analytical background aligns with intelligence role.",
+  "gap": "Not a core product management role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010337774218": {
+  "fit": "Relevant functional role, good domain transition point.",
+  "gap": "Lack of e-commerce experience and technical depth.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010337929272": {
+  "fit": "Matches Product Owner scope and technical domain.",
+  "gap": "Lack of dedicated, long-term software PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010336251273": {
+  "fit": "Matches operational background and large corporate structure.",
+  "gap": "Physical product focus deviates from software PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010339391689": {
+  "fit": "Strong analytical foundation; operations background matches role.",
+  "gap": "Banking domain and non-product job title.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010335344190": {
+  "fit": "Matches her industrial background and analytical strength.",
+  "gap": "Lack of full-time PM experience and coding.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010332250943": {
+  "fit": "Banking domain matches post-MBA target area",
+  "gap": "Requires senior experience she does not possess",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010333672118": {
+  "fit": "Strong operational background aligns with Tech4Ops domain.",
+  "gap": "Lacks formal PM/PO experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010329739281": {
+  "fit": "Operational complexity matches space/industrial domain.",
+  "gap": "Role title ambiguity; likely less product ownership.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010344079695": {
+  "fit": "Matches operational background and technical mindset.",
+  "gap": "Likely requires more product shipping experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010341451202": {
+  "fit": "Aligned with product-adjacent corporate roles.",
+  "gap": "Role is marketing/communications, not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010334371048": {
+  "fit": "Operations and analytical background matches well",
+  "gap": "Title implies senior level, not entry-level",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010348247804": {
+  "fit": "Operations background aligns with industrial product management.",
+  "gap": "Physical goods focus, likely lacks software product component.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492141517": {
+  "fit": "Strong domain analytical skills transfer.",
+  "gap": "Far too senior, wrong job function.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010327664161": {
+  "fit": "Stichd is in Netherlands; operations background aligns.",
+  "gap": "Likely retail/physical merchandise, not digital product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010343860080": {
+  "fit": "Government digital infrastructure aligns with operational background.",
+  "gap": "Likely requires fluent Dutch and public sector experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
