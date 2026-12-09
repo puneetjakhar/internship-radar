@@ -312,6 +312,18 @@
     "notes": "Via DOM link heuristic (Playwright)."
   },
   {
+    "company": "Oliver Wyman Amsterdam",
+    "job_title": "Oliver Wyman - Forward Deployed Engineer \u2014 Data & Analytics Job ID is R_366366",
+    "location": "Netherlands",
+    "careers_url": "https://careers.marsh.com/global/en/oliver-wyman-early-careers-search",
+    "job_url": "https://careers.marsh.com/global/en/job/R_366366/Oliver-Wyman-Forward-Deployed-Engineer-\u2014-Data-Analytics",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
     "company": "KPMG Netherlands",
     "job_title": "Product Owner / Manager Innovation Audit",
     "location": "Netherlands",
@@ -442,18 +454,6 @@
     "date_posted": null,
     "description": "",
     "notes": "Via Picnic RSC slug extraction."
-  },
-  {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Product Management, Asset & Wealth Management, Private Wealth Management\nNew York\u00b7United States\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/186256",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
   },
   {
     "company": "Netlight",
@@ -634,17 +634,6 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Rockwell Automation B.V.",
-    "job_title": "Business Operations Program Manager - IPP",
-    "location": "3 Locations",
-    "careers_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
-    "job_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Business-Operations-Program-Manager---IPP_R26-8103",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
   },
   {
     "company": "HelloFresh Netherlands B.V.",

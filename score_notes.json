@@ -3553,5 +3553,15 @@
   "fit": "domain mismatch, no digital product",
   "gap": "lacks food product experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499041613": {
+  "fit": "Energy/Maps domain, MBA, analytical background",
+  "gap": "No Dutch fluency, lacks full PM track record",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499227946": {
+  "fit": "Product Owner, entry-level",
+  "gap": "No Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
