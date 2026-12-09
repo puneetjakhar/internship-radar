@@ -3648,5 +3648,25 @@
   "fit": "Domain edge low",
   "gap": "No coding skills",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500204952": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499881963": {
+  "fit": "MBA, analytical, some product exposure",
+  "gap": "No SaaS experience, no Dutch, senior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/190516": {
+  "fit": "MBA, product interest, relevant domain",
+  "gap": "Limited full‑time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0494dc393ed702b6": {
+  "fit": "MBA, analytical, some fintech exposure",
+  "gap": "No full‑time PM experience, no Dutch fluency",
+  "by": "groq gpt-oss-120b"
  }
 }
