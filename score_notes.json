@@ -3583,5 +3583,35 @@
   "fit": "low domain, limited PO experience",
   "gap": "no proven PO, lacks architecture background",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488549233": {
+  "fit": "Domain edge energy/maps",
+  "gap": "Lacks coding skills",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499098149": {
+  "fit": "MBA, strong analytical background",
+  "gap": "no product management experience, fintech domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497627959": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "No Dutch, AI technical depth",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490608266": {
+  "fit": "Strong analytical background",
+  "gap": "Limited product management focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4491510411": {
+  "fit": "energy/industrial domain relevance",
+  "gap": "not product management role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4474967957": {
+  "fit": "Analytical, transport domain, MBA",
+  "gap": "Not product manager role",
+  "by": "groq gpt-oss-120b"
  }
 }
