@@ -3613,5 +3613,10 @@
   "fit": "Analytical, transport domain, MBA",
   "gap": "Not product manager role",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=7e01779158c70dc8": {
+  "fit": "Product management title and business strategy focus.",
+  "gap": "Physical retail, unrelated domain, requires deep experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
