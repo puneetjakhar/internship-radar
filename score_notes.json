@@ -3713,5 +3713,25 @@
   "fit": "Post-MBA tech PM role in Netherlands",
   "gap": "Requires deep developer tooling and platform knowledge",
   "by": "gemini-3.5-flash"
+ },
+ "https://higher.gs.com/roles/189852": {
+  "fit": "Finance focus, not product",
+  "gap": "Lacks product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/185869": {
+  "fit": "Operates within a financial product context.",
+  "gap": "This is a finance/accounting role, not PM.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4454820031": {
+  "fit": "High technical and operations credibility",
+  "gap": "Insufficient PM experience for a Senior role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4488526081": {
+  "fit": "Product management title in the Netherlands",
+  "gap": "Title in Dutch; likely requires Dutch fluency",
+  "by": "gemini-3.5-flash"
  }
 }
