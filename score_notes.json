@@ -4073,5 +4073,25 @@
   "fit": "Strong academic background and relevant MBA network.",
   "gap": "Lacks required 5+ years of PM experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500295873": {
+  "fit": "Domain‑fit, analytical background",
+  "gap": "Limited PM experience, Dutch beginner",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=0ac2fcb8f5fd87b8": {
+  "fit": "No overlap; requires deep cloud storage expertise.",
+  "gap": "Lacks hands-on engineering/cloud infrastructure PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489579266": {
+  "fit": "Operates within electronics product lifecycle domain",
+  "gap": "Engineering focused, not a Product Management role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494159137": {
+  "fit": "Analytical background aligns with BA core skills",
+  "gap": "Title is senior; lacks direct product experience",
+  "by": "gemini-3.1-flash-lite"
  }
 }
