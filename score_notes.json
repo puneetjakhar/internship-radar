@@ -3803,5 +3803,55 @@
   "fit": "Matches Product Owner track in Netherlands",
   "gap": "Too senior; asks for Senior PO experience",
   "by": "gemini-3.5-flash"
+ },
+ "https://job-boards.greenhouse.io/workatbackbase/jobs/8418384": {
+  "fit": "Strong operations background and product ops fit",
+  "gap": "Requires 5+ years specifically in software environment",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500281303": {
+  "fit": "Strong engineering and domain background matches well.",
+  "gap": "Significant seniority gap; lacks necessary product experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482458841": {
+  "fit": "domain edge, MBA, Netherlands",
+  "gap": "requires coding, senior level",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4490043221": {
+  "fit": "Technical background and customer-facing potential.",
+  "gap": "Forward deployed engineer usually requires hands-on coding.",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4497194538": {
+  "fit": "Maps domain relevance",
+  "gap": "No coding experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4496766294": {
+  "fit": "Utrecht location is ideal for candidate",
+  "gap": "Requires coding, lacks product management focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492721576": {
+  "fit": "technical, coding heavy",
+  "gap": "no coding skills",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4447576487": {
+  "fit": "domain relevance (maps)",
+  "gap": "lacks coding skills",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4489603446": {
+  "fit": "Analytical background and engineering degree from IIT",
+  "gap": "Requires software coding skills she lacks",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4492625453": {
+  "fit": "none",
+  "gap": "no coding skills",
+  "by": "groq gpt-oss-120b"
  }
 }
