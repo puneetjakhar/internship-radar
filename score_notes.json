@@ -3863,5 +3863,60 @@
   "fit": "Operations background fits purchase execution domain well",
   "gap": "Requires 4-7 years of prior PM experience",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4491177362": {
+  "fit": "MBA, ops, analytical, relevant domain",
+  "gap": "Limited product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499870455": {
+  "fit": "Matches consulting and large-scale operations experience.",
+  "gap": "Too senior; ERP/SAP implementation is not product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4420972783": {
+  "fit": "Programme management aligns with her operational background",
+  "gap": "Title is senior; role is not product",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500292388": {
+  "fit": "Matches PM role, suitable for MBA background.",
+  "gap": "Lack of full-time PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4479814360": {
+  "fit": "energy/industrial domain aligns",
+  "gap": "limited Dutch fluency",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498047701": {
+  "fit": "Program management aligns with her operational background",
+  "gap": "Requires senior experience; not a product role",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492149750": {
+  "fit": "Matches operational/strategic background and MBA level.",
+  "gap": "Not a product role; senior-level requirement.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498692504": {
+  "fit": "Program mgmt, not product",
+  "gap": "No product focus",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499890074": {
+  "fit": "Matches location and general analytical background",
+  "gap": "Primarily an engineering role, not product management",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485463537": {
+  "fit": "Matches program management, operational, and technical background.",
+  "gap": "Not a product role; security domain requires expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4468273159": {
+  "fit": "energy/transport domain relevance",
+  "gap": "no full‑time product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
