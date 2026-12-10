@@ -4428,5 +4428,10 @@
   "fit": "Relevant product manager title, Netherlands based.",
   "gap": "Lacks specific, proven track record in software.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=22efaeab0185f545": {
+  "fit": "Domain overlaps with her operations background.",
+  "gap": "Requires Dutch fluency and excessive seniority.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
