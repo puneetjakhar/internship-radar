@@ -4543,5 +4543,40 @@
   "fit": "strong analytical, MBA background",
   "gap": "limited product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500858735": {
+  "fit": "domain edge, analytical background",
+  "gap": "lacks senior product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499678285": {
+  "fit": "Matches desired product role location.",
+  "gap": "Physical goods, not tech/software product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4469128038": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "No proven PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500830243": {
+  "fit": "Commercial, analytical, and strategy-focused professional role.",
+  "gap": "Not a product management role; revenue-focused.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499679184": {
+  "fit": "Matches domain expertise in energy and operations.",
+  "gap": "Lack of proven technical shipping experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=8e40dcc89d9d064e": {
+  "fit": "Entry-level role, matches post-MBA career transition goals.",
+  "gap": "Heavy sales/distribution focus, requires Dutch fluency.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499694708": {
+  "fit": "Matches tech-adjacent product role title.",
+  "gap": "Vanshika lacks the senior product experience required.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
