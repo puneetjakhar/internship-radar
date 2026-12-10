@@ -4458,5 +4458,10 @@
   "fit": "MBA, stakeholder management",
   "gap": "no insurance domain, limited Dutch",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499686248": {
+  "fit": "Limited domain, language barrier",
+  "gap": "No Dutch fluency, unrelated domain",
+  "by": "groq gpt-oss-120b"
  }
 }
