@@ -4493,5 +4493,25 @@
   "fit": "Mid-level role in Amsterdam, English speaking",
   "gap": "Lacks 3+ years mobile app & SDK experience",
   "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=02b4e93d30b5f29b": {
+  "fit": "energy/industrial integration domain",
+  "gap": "limited Dutch, no senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497987986": {
+  "fit": "Domain match, MBA, analytical",
+  "gap": "Limited Dutch, no product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499697331": {
+  "fit": "Growth and GTM fit post-MBA profile",
+  "gap": "No description; Lead title may demand experience",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499667536": {
+  "fit": "SaaS Product Owner role in Netherlands",
+  "gap": "Job title and listing in Dutch",
+  "by": "gemini-3.5-flash"
  }
 }
