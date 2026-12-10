@@ -4403,5 +4403,15 @@
   "fit": "Operational background and MBA leverage.",
   "gap": "Not a product role; revenue management focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901": {
+  "fit": "Leverages her analytical and operations background.",
+  "gap": "Sales role, not core product management.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496964626": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Dutch fluency required",
+  "by": "groq gpt-oss-120b"
  }
 }
