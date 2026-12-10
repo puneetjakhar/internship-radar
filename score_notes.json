@@ -4663,5 +4663,15 @@
   "fit": "Operations background matches industrial gaskets niche.",
   "gap": "Sales role, not product management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498713493": {
+  "fit": "Matches potential energy/industrial domain experience.",
+  "gap": "Title implies seniority level beyond her experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500810591": {
+  "fit": "Operations background and MBA suit analyst role.",
+  "gap": "Role is more analytical than product ownership.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
