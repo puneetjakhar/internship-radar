@@ -4413,5 +4413,10 @@
   "fit": "MBA, analytical, domain relevance",
   "gap": "Dutch fluency required",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500636374": {
+  "fit": "Strong quantitative, strategic, and analytical background.",
+  "gap": "Requires deeper established product management experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
