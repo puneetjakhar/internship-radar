@@ -4368,5 +4368,30 @@
   "fit": "Strong consulting fit, domain aligns with MBA.",
   "gap": "EY is consulting, not pure product management.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=2b7e2394679719fc": {
+  "fit": "minimal domain relevance",
+  "gap": "lacks coding and senior engineering experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500610078": {
+  "fit": "Strong analytical background for business analysis.",
+  "gap": "Non-product role, unlikely to involve product strategy.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500616016": {
+  "fit": "Entry product analyst role in mobility/aviation",
+  "gap": "No job description provided to verify requirements",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=26e5ae66b4f9956e": {
+  "fit": "MBA, analytical, domain edge limited",
+  "gap": "Fluent Dutch required, limited insurance experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=6230fb09ffbeedac": {
+  "fit": "Valuable operational experience and startup agility.",
+  "gap": "Requires fluent Dutch which she lacks.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
