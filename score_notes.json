@@ -4418,5 +4418,15 @@
   "fit": "Strong quantitative, strategic, and analytical background.",
   "gap": "Requires deeper established product management experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498341948": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "No Dutch fluency, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1009416091162": {
+  "fit": "Relevant product manager title, Netherlands based.",
+  "gap": "Lacks specific, proven track record in software.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
