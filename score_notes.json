@@ -4538,5 +4538,10 @@
   "fit": "MBA, growth experience",
   "gap": "no product manager track record",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500857811": {
+  "fit": "strong analytical, MBA background",
+  "gap": "limited product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
