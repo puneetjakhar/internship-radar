@@ -4578,5 +4578,75 @@
   "fit": "Matches tech-adjacent product role title.",
   "gap": "Vanshika lacks the senior product experience required.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500846875": {
+  "fit": "Domain edge energy/maps",
+  "gap": "No full-time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500860127": {
+  "fit": "Strong match for product operations and strategy.",
+  "gap": "Dynamics 365 requires ERP domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489484807": {
+  "fit": "PO role aligns with post-MBA transition goals.",
+  "gap": "Potential domain misalignment and lack of description.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494885049": {
+  "fit": "Domain alignment with energy and infrastructure sector.",
+  "gap": "Dutch language required for maintenance/operations product roles.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499697803": {
+  "fit": "Operations analytics, MBA, domain experience",
+  "gap": "Limited product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499654850": {
+  "fit": "Matches 'Product Specialist' category for entry-level.",
+  "gap": "Lack of Dutch; role likely operational, not strategic.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499685032": {
+  "fit": "limited domain relevance",
+  "gap": "not product management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4498396630": {
+  "fit": "Strong engineering/analytical background.",
+  "gap": "Likely requires production coding skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4463391194": {
+  "fit": "Matches potential audit domain knowledge.",
+  "gap": "Requires coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500832394": {
+  "fit": "MBA, analytical, relevant domain",
+  "gap": "No Dutch, limited PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4497626726": {
+  "fit": "Strong quantitative and operational background.",
+  "gap": "Requires coding skills and engineering expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492132393": {
+  "fit": "Matches PM career pivot, relevant technical domain.",
+  "gap": "IAM requires specialized security and identity knowledge.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498769241": {
+  "fit": "Relevant functional title for MBA-level transition.",
+  "gap": "Minimal PM experience; potential lack of e-commerce domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4496932598": {
+  "fit": "Strong quantitative background and transferrable operational experience.",
+  "gap": "Lacks required seniority and direct product track-record.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
