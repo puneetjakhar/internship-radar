@@ -4393,5 +4393,15 @@
   "fit": "Valuable operational experience and startup agility.",
   "gap": "Requires fluent Dutch which she lacks.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=c13cd92663d959c1": {
+  "fit": "Matches strategy, operations, and construction-heavy domain interest.",
+  "gap": "This is a consulting/client-facing role, not product.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485370029": {
+  "fit": "Operational background and MBA leverage.",
+  "gap": "Not a product role; revenue management focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
