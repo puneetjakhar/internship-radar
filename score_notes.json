@@ -4528,5 +4528,15 @@
   "fit": "domain edge, MBA, analytical",
   "gap": "lack of product management experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://nl.indeed.com/viewjob?jk=45b08b76171f526d": {
+  "fit": "Strong analytical and stakeholder skills",
+  "gap": "Limited direct product analyst experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500817723": {
+  "fit": "MBA, growth experience",
+  "gap": "no product manager track record",
+  "by": "groq gpt-oss-120b"
  }
 }
