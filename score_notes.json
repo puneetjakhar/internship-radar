@@ -4463,5 +4463,35 @@
   "fit": "Limited domain, language barrier",
   "gap": "No Dutch fluency, unrelated domain",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499675843": {
+  "fit": "Junior PM role in Netherlands, strong fit",
+  "gap": "Apeldoorn location requires commute; missing job description",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499667327": {
+  "fit": "Mobility domain, analytical background",
+  "gap": "Limited Dutch, no full-time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://job-boards.greenhouse.io/adyen/jobs/8360175": {
+  "fit": "Fits MBA strategy and operational leadership background",
+  "gap": "No fintech domain edge or direct PM background",
+  "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500815497": {
+  "fit": "MBA, analytical, product interest",
+  "gap": "Limited product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499701134": {
+  "fit": "Tech organization in Amsterdam location",
+  "gap": "Engineering management role requiring strong coding background",
+  "by": "gemini-3.5-flash"
+ },
+ "https://nl.indeed.com/viewjob?jk=5695dfa4c6082c38": {
+  "fit": "Mid-level role in Amsterdam, English speaking",
+  "gap": "Lacks 3+ years mobile app & SDK experience",
+  "by": "gemini-3.5-flash"
  }
 }

@@ -133,6 +133,18 @@
   },
   {
     "company": "Adyen N.V.",
+    "job_title": "Strategy and Program Manager, Global Operations",
+    "location": "Amsterdam, Netherlands",
+    "careers_url": "https://careers.adyen.com",
+    "job_url": "https://job-boards.greenhouse.io/adyen/jobs/8360175",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": "2026-11-06",
+    "description": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.&nbsp; For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The role&nbsp; We're looking for a Strategy &amp; Program Manager to help shape the future of Adyen's Global Operations.&nbsp;Our customers\u2019 needs are changing quickly. They increasingly work through AI agents and expect service that is instant, proactive, and already knows their context. The same shift is coming for our own teams. As routine work moves to intelligent systems, the value of our people moves to judgment, complex problems, and relationships. You'll help define what Adyen's service model looks like next, and lead the programs that make it real. That means deciding where to focus first, designing how Operations, Commercial, Product, and Engineering build together, and bringing a global organization of 1,000+ people along as their roles evolve. This is a role for a strategic operator who is energized by building something new. You won't be tracking tasks. You'll take on the hardest, least-defined problems in the organization, turn them into structures that scale, and see them through to adoption. Your focus will shift as priorities shift, so expect a broad scope and an environment that keeps changing. What you\u2019ll do Shape what comes next: Help define how our service model evolves as AI changes what customers expect and what our teams can do, and turn that direction into a program with clear priorities. Audit how work really gets done: Scope the manual processes that create bottlenecks for our teams and our customers. Size each one and decide what to change, what to automate, and how. Turn reactive into proactive: Look at what our teams do today and find the signals that let us act before a merchant has to ask. Turn those signals into value for customers and into new ways of working. Co-design and build with Product, Engineering, and Commercial: Work cross-functionally to scope, sequence, and ship the tools our own teams need, with clear ownership and a shared way to set priorities. Build AI into how we work: Work out where agents, simple automation, or people should lead, and re-engineer processes, data, and roles to match, beyond adopting a tool. Bring the organization with you: Plan how roles, skills, and ways of working evolve, and make sure new tools are adopted and not only launched. Prove it with data: Define the outcomes that matter, set baselines, and show what is getting better for our merchan",
+    "notes": "Dept: Strategy & Execution. Via Greenhouse board."
+  },
+  {
+    "company": "Adyen N.V.",
     "job_title": "Vice President of Product Management, In Store Experience",
     "location": "Amsterdam, Netherlands",
     "careers_url": "https://careers.adyen.com",
@@ -250,6 +262,28 @@
     "date_posted": "2026-10-29",
     "description": "&nbsp; Flow Traders runs on data. Trading, research, finance, and operations all depend on reliable numbers and a clear understanding of what those numbers mean. Today, business teams bring questions and project ideas to our BI and FP&amp;A specialists, but there is a gap between business intent and the specific, measurable requirements needed to deliver effective solutions. This can result in projects starting without a clear definition of ROI and KPIs lacking clear business ownership. As a Senior Business Analyst, you will bridge this gap by translating business needs into actionable requirements, challenging business cases before they become projects, and establishing clear KPI definitions and ownership. You will work closely with business stakeholders, project management, BI, and FP&amp;A to ensure initiatives are properly defined, prioritized, and measured against their expected returns. This is an advisory role where you will act as an internal consultant, expected to form independent views, challenge weak reasoning, and drive decisions with senior stakeholders. Rather than building pipelines or dashboards yourself, you will focus on the frameworks, requirements, and processes that enable analytics and data engineers to deliver effective solutions. Your work will help establish accountability for business metrics, improve project prioritization, and ensure technical teams can focus on delivery rather than requirements discovery. What you will do Translate business intent into requirements. Work with business teams to understand the decisions behind their requests and translate ambiguous questions into clear, testable requirements that analytics and data engineers can build from independently. Prioritize business requests. Evaluate incoming requests based on their expected value and required effort, challenging or rejecting initiatives that lack sufficient justification. Define and track project ROI. Collaborate with project management to establish expected returns and measurement frameworks before projects begin. Challenge business cases with unclear, unattributable, or overlapping benefits and track realized versus projected outcomes after delivery. Establish KPI definitions and ownership. Facilitate discussions with business stakeholders to define metrics, their underlying data, and the decisions they support. Secure formal sign-off from named business owners and conduct recurring reviews to keep definitions relevant. Drive alignment across departments. Resolve conflicting metric definitions between business teams, establish consistency, and escalate disagreements where alignment cannot be reached. Bridge business, BI, and FP&amp;A. Act as the central point of translation between departmental business questions and reporting requirements, ensuring stakeholders understand the origins and meaning of their data. Improve reporting effectiveness. Identify and consolidate reporting that no longer supports business decisions, reducing unnecessar",
     "notes": "Dept: Data. Via Greenhouse board."
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Product Manager Quality Engineering",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Owner-Secure-Software-Quality---Scanning_JR_00145682",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Rabobank Nederland",
+    "job_title": "Product Manager - Software Delivery Platform",
+    "location": "Utrecht Croeselaan 18",
+    "careers_url": "https://rabobank.wd3.myworkdayjobs.com/jobs",
+    "job_url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Product-Manager---Software-Delivery-Platform_JR_00146722",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "BCG Amsterdam",
