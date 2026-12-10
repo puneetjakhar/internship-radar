@@ -4433,5 +4433,25 @@
   "fit": "Domain overlaps with her operations background.",
   "gap": "Requires Dutch fluency and excessive seniority.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500651544": {
+  "fit": "Strong engineering background, fits technical product domain",
+  "gap": "Lack of software PM/DevSecOps experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500648848": {
+  "fit": "Programme management aligns with her operational background.",
+  "gap": "Seniority mismatch, not a core product role.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=ec1636df68896a45": {
+  "fit": "Strong operational, analytical, and stakeholder management background.",
+  "gap": "Requires Dutch fluency and deep finance/regulatory domain.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=aa5d0a21cf66f27c": {
+  "fit": "Strong operational, regulatory, and stakeholder management alignment.",
+  "gap": "Requires fluency in Dutch and finance domain.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
