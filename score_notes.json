@@ -4648,5 +4648,20 @@
   "fit": "Strong quantitative background and transferrable operational experience.",
   "gap": "Lacks required seniority and direct product track-record.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499758572": {
+  "fit": "Matches domain/tech product, post-MBA potential",
+  "gap": "Lacks required seniority and formal PM experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500679817": {
+  "fit": "domain mismatch",
+  "gap": "not product management",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4488687963": {
+  "fit": "Operations background matches industrial gaskets niche.",
+  "gap": "Sales role, not product management.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
