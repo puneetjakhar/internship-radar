@@ -4513,5 +4513,10 @@
   "fit": "SaaS Product Owner role in Netherlands",
   "gap": "Job title and listing in Dutch",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499682933": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Lacks full-time product management experience",
+  "by": "groq gpt-oss-120b"
  }
 }
