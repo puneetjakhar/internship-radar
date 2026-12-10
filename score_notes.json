@@ -4453,5 +4453,10 @@
   "fit": "Strong operational, regulatory, and stakeholder management alignment.",
   "gap": "Requires fluency in Dutch and finance domain.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=53b3a43723a1bf8c": {
+  "fit": "MBA, stakeholder management",
+  "gap": "no insurance domain, limited Dutch",
+  "by": "groq gpt-oss-120b"
  }
 }
