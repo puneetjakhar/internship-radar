@@ -4883,5 +4883,60 @@
   "fit": "Analyst role close to product, post-MBA fit",
   "gap": "Level 3 suggests seniority beyond current PM experience",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349490108": {
+  "fit": "Analytical MBA, product interest",
+  "gap": "Insufficient Dutch, domain, seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010350742157": {
+  "fit": "Strong operational and analytical background aligns well",
+  "gap": "Lacks full-time product experience and domain expertise",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349258684": {
+  "fit": "Matches PM role and operational background",
+  "gap": "Likely physical/service security, lacks tech focus",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010349431293": {
+  "fit": "Analytical, strategy, MBA",
+  "gap": "Limited product experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500195008": {
+  "fit": "Matches functional role; leverages domain operations background.",
+  "gap": "Requires specific eCommerce domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010351734877": {
+  "fit": "Strong commercial and operational background aligns well.",
+  "gap": "Dutch language requirement and commercial focus divergence.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010170328058": {
+  "fit": "Tech company in Netherlands.",
+  "gap": "Requires engineering/coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498136041": {
+  "fit": "MBA analytics, domain relevance",
+  "gap": "AI technical depth lacking",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010327574938": {
+  "fit": "Relevant product title and marketing-adjacent scope.",
+  "gap": "Lacks specific track record in growth/acquisition.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://higher.gs.com/roles/169661": {
+  "fit": "MBA, analytical background",
+  "gap": "Finance domain, no Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.glassdoor.nl/job-listing/j?jl=1010350295230": {
+  "fit": "Relevant operational experience in large corporate environments.",
+  "gap": "Requires fluency in Dutch, physical insurance focus.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
