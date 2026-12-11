@@ -4718,5 +4718,10 @@
   "fit": "Matches operational/process improvement background.",
   "gap": "Not a software product management role.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500428099": {
+  "fit": "Matches analytical background and MBA skill set.",
+  "gap": "Not a product role; finance-heavy domain mismatch.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
