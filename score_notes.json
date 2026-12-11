@@ -4838,5 +4838,15 @@
   "fit": "Programme management role in target location",
   "gap": "Seniority mismatch and not core product management",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500156427": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "No proven product track",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500146746": {
+  "fit": "Relevant digital/smart lighting hardware-software product area",
+  "gap": "Dutch title implies potential Dutch language requirement",
+  "by": "gemini-3.5-flash"
  }
 }
