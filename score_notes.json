@@ -4768,5 +4768,60 @@
   "fit": "Operations background aligns well with industrial products.",
   "gap": "Product Owner roles often require internal domain expertise.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497455146": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "no full-time PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501365074": {
+  "fit": "Relevant operational and industrial domain background.",
+  "gap": "Dutch language required; physical product focus.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500157007": {
+  "fit": "Matches PM career pivot, strong analytical background.",
+  "gap": "No description; EY typically favors consulting background.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4478791445": {
+  "fit": "MBA, analytical, domain edge",
+  "gap": "Limited product ownership experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4492054444": {
+  "fit": "Matches operational/technical domain and location.",
+  "gap": "Role ambiguity; may be sales or technical.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4485844330": {
+  "fit": "Matches 'Product Owner' and enterprise process background.",
+  "gap": "Dutch language risk, domain unrelated to HR.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4497530532": {
+  "fit": "Matches desired role type and local geography",
+  "gap": "Lack of full-time product management experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4493801399": {
+  "fit": "Strong transferable skills for PO role.",
+  "gap": "Lacks specific accountancy software domain expertise.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500241611": {
+  "fit": "Operations background, Rotterdam based, platform relevance.",
+  "gap": "Lacks 4-6 years of professional PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4484030446": {
+  "fit": "Strong domain alignment with industrial operations.",
+  "gap": "Lack of full-time digital PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500481335": {
+  "fit": "Matches analytical/stakeholder management aspect.",
+  "gap": "Requires coding, she has no engineering background.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
