@@ -4763,5 +4763,10 @@
   "fit": "Digital product role based in Amsterdam",
   "gap": "No description; unknown Dutch or experience requirements",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4501352284": {
+  "fit": "Operations background aligns well with industrial products.",
+  "gap": "Product Owner roles often require internal domain expertise.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
