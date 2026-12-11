@@ -4723,5 +4723,15 @@
   "fit": "Matches analytical background and MBA skill set.",
   "gap": "Not a product role; finance-heavy domain mismatch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499118307": {
+  "fit": "Matches domain expertise in energy and industrial.",
+  "gap": "Seniority level exceeds current PM experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4482937894": {
+  "fit": "Product management title; domain aligns with operations.",
+  "gap": "Physical goods product management, not software.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
