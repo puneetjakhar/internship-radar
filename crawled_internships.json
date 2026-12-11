@@ -264,6 +264,18 @@
     "notes": "Dept: Data. Via Greenhouse board."
   },
   {
+    "company": "Mollie B.V.",
+    "job_title": "Product Delivery Manager II - In Person Payments",
+    "location": "Amsterdam",
+    "careers_url": "https://jobs.ashbyhq.com/mollie",
+    "job_url": "https://jobs.ashbyhq.com/mollie/42a2e220-2f7d-48d9-ac38-31ab269d63c9",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": "2026-12-11",
+    "description": "Product Delivery Manager II - In Person Payments Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind. We\u2019re one of Europe\u2019s fastest-growing fintechs, with 900+ Mollies across 12+ locations. Our people make this growth possible. We move fast, build with purpose and care deeply about our customers. Whether you\u2019re solving problems, building market-leading products or exploring how AI can make work smarter, you\u2019ll have the freedom to create and the trust to deliver. If you\u2019re ready to grow, shape the future of fintech and join an ambitious, high-performing team, this is the place for you. Your impact The payments team within IPP encompasses two key areas: Core-backend processing and our Mollie built applications running across devices. As Product Delivery Manager, you'll own high-impact projects across these solutions. Your job is to make sure every in-person transaction is fast, reliable, resilient, and seamlessly routed from our terminals and tap-to-pay solutions to our processing engine. Every physical transaction Mollie processes runs through what these teams deliver, so reliability and performance directly impact our business. You'll have direct ownership of high-impact projects across the payment backbone for one of our fastest-growing strategic bets. Expect complex payment problems to solve, customer-facing applications to build, and features to launch at European scale. You'll work closely with engineering leadership across both the Core-backend and Mobile-app teams, alongside Design, Partnerships, and Commercial teams. This is an individual contributor role that grows with you, allowing you to become the go-to product, technical and commercial voice for our In Store payments\u2019 strategy across devices and backend infrastructures as the team scales. What you'll ship High impact projects across the Payments team across the backend and devices\u2019 part of our solution. Expanded and optimised in person payment method support that drives merchant conversion and international coverage Enterprise grade reliability, low latency and high availability across all IPP services Evolved system architecture and technical performance, in close partnership with the engineering team. What you'll bring A proven track record of owning backend, gateway or core payment processing products Experience leading a dedicated squad of software engineers, as this is not a pure process PM role A solid technical foundation, including comfort with APIs, distributed architectures, high availability services and latency sensitive platforms Strong merchant and customer empathy, with the ability to connect core metrics to the merchant checkout experience PDM II or S",
+    "notes": "Via Ashby API."
+  },
+  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -432,6 +444,18 @@
     "notes": "Via Picnic RSC slug extraction."
   },
   {
+    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
+    "job_title": "Asset & Wealth Management, Public, QIS, External Product Specialists, Analyst, Tokyo\nMinato-Ku\u00b7Japan\n\u00b7Analyst",
+    "location": "Netherlands",
+    "careers_url": "https://higher.gs.com/roles",
+    "job_url": "https://higher.gs.com/roles/188523",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
     "company": "Netlight",
     "job_title": "Sales & Growth Manager",
     "location": "Amsterdam",
@@ -509,30 +533,6 @@
     "location": "Netherlands",
     "careers_url": "https://werkenbijvgz.nl/vacature-overzicht/",
     "job_url": "https://werkenbijvgz.nl/vacature/cooperatie-vgz/senior-communicatiestrateeg-product-owner-3/?jobid=1995&pubid=4299",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Vinted Netherlands B.V.",
-    "job_title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
-    "location": "Amsterdam",
-    "careers_url": "https://careers.vinted.com/jobs?department=Engineering&location=Amsterdam",
-    "job_url": "https://careers.vinted.com/jobs/5027453101?gh_jid=5027453101",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "Brief info about Vinted&nbsp; Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third. The Vinted Group is made up of three business units that support this mission: Vinted Marketplace is Europe\u2019s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life. Vinted Go enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces. Vinted Pay is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members. Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp; Information about the position&nbsp; Vinted's business has grown roughly 50% a year, and our infrastructure has to be ready for 10x today's transaction volume by 2030. It means modernizing how we build, provision, and run infrastructure, with automation and self-service replacing tickets and manual work. We need a Sr. TPM to own the program that makes it happen. The 10x Scale program starts in Foundations, the domain that runs Vinted's data centers, compute, traffic routing, and cloud. It spans hardware and network provisioning, Kubernetes lifecycle automation, hybrid on-prem and cloud clusters, persistent workloads on Kubernetes, network capacity across data centers, and workload rightsizing. Scope is expanding: reaching 10x also depends on Platform, Security, and the product domains whose services run on this infrastructure. You'll be the person who connects all of it. If you want a multi-year program with real technical depth, hard numbers, and visibility at engineering leadership level, this is the role. In this position, you\u2019ll&nbsp; Own the Infrastructure for 10x scale program end to end: turn the target state into a multi-year roadmap with milestones, owners, and outcome metrics, and keep it current as the business and architecture evolve Run a portfolio of 15+ initiatives across compute, data center, network, cloud and other teams, managing the dependencies between them Grow the program beyond Foundations: bring Platform, Security, and product domains into scope, agree what each must deliver, and make those commitments visible in th",
-    "notes": "Via __NEXT_DATA__ (Playwright)."
-  },
-  {
-    "company": "Simple Life App",
-    "job_title": "Senior Product Manager",
-    "location": "Netherlands",
-    "careers_url": "https://jobs.simple.life/jobs",
-    "job_url": "https://jobs.simple.life/jobs/8788719-senior-product-manager",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,

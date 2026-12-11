@@ -4848,5 +4848,15 @@
   "fit": "Relevant digital/smart lighting hardware-software product area",
   "gap": "Dutch title implies potential Dutch language requirement",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500158786": {
+  "fit": "Maps/tech domain relevance",
+  "gap": "Insufficient senior PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://jobs.ashbyhq.com/mollie/42a2e220-2f7d-48d9-ac38-31ab269d63c9": {
+  "fit": "Strong operational and analytical mindset.",
+  "gap": "Lacks required backend/payments experience and domain expertise.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
