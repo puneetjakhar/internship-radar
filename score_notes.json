@@ -4823,5 +4823,20 @@
   "fit": "Matches analytical/stakeholder management aspect.",
   "gap": "Requires coding, she has no engineering background.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=cd95e3bafa0e8a77": {
+  "fit": "strong analytical, stakeholder management",
+  "gap": "limited Dutch, no full‑time PM track",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501326454": {
+  "fit": "Operations background matches delivery services domain",
+  "gap": "Lacks established full-time product management experience",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499131902": {
+  "fit": "Programme management role in target location",
+  "gap": "Seniority mismatch and not core product management",
+  "by": "gemini-3.5-flash"
  }
 }
