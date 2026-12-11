@@ -4733,5 +4733,10 @@
   "fit": "Product management title; domain aligns with operations.",
   "gap": "Physical goods product management, not software.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4492197177": {
+  "fit": "Industry domain alignment with construction/operations.",
+  "gap": "Extreme seniority gap; lacks necessary experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
