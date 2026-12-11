@@ -4693,5 +4693,30 @@
   "fit": "Matches energy/industrial domain and operations experience.",
   "gap": "Lack of full-time PM track record.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499789397": {
+  "fit": "domain edge (mobility/maps)",
+  "gap": "not product/engineering coding role",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://higher.gs.com/roles/188523": {
+  "fit": "None; role is sales/finance, not product",
+  "gap": "Wrong function; location mismatch (Tokyo vs NL)",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4494601916": {
+  "fit": "Leadership role, domain mismatch",
+  "gap": "Requires Dutch fluency, senior experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4494212621": {
+  "fit": "Strong academic pedigree, interest in AI.",
+  "gap": "Requires senior experience and leadership skills.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4489749134": {
+  "fit": "Matches operational/process improvement background.",
+  "gap": "Not a software product management role.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
