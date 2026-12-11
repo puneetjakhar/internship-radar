@@ -4758,5 +4758,10 @@
   "fit": "Location matches in Amsterdam",
   "gap": "Pharma role, not tech product management",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4499885428": {
+  "fit": "Digital product role based in Amsterdam",
+  "gap": "No description; unknown Dutch or experience requirements",
+  "by": "gemini-3.5-flash"
  }
 }
