@@ -4863,5 +4863,15 @@
   "fit": "Industrial background aligns well with Rockwell Automation.",
   "gap": "No description; potential experience/language mismatch.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500174962": {
+  "fit": "Limited product relevance",
+  "gap": "Lacks product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501520205": {
+  "fit": "Good domain match in automotive/mobility sector.",
+  "gap": "Lacks specific, multi-year product management tenure.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
