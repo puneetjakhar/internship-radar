@@ -4873,5 +4873,10 @@
   "fit": "Good domain match in automotive/mobility sector.",
   "gap": "Lacks specific, multi-year product management tenure.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://nl.indeed.com/viewjob?jk=05c79f1f85c37eb9": {
+  "fit": "Operations background aligns with physical security sector.",
+  "gap": "Dutch language required; focuses on physical services.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
