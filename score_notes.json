@@ -4738,5 +4738,15 @@
   "fit": "Industry domain alignment with construction/operations.",
   "gap": "Extreme seniority gap; lacks necessary experience.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499135559": {
+  "fit": "MBA, domain relevance, leadership experience",
+  "gap": "Lacks required product management experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501333278": {
+  "fit": "Automotive domain aligns with TomTom experience",
+  "gap": "No description; potential physical product or Dutch requirement",
+  "by": "gemini-3.5-flash"
  }
 }
