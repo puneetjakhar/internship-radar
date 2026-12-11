@@ -4938,5 +4938,15 @@
   "fit": "Relevant operational experience in large corporate environments.",
   "gap": "Requires fluency in Dutch, physical insurance focus.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501546333": {
+  "fit": "some domain relevance",
+  "gap": "insufficient Dutch",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500505985": {
+  "fit": "Strong quantitative background and tech exposure.",
+  "gap": "Requires deeper software growth experience.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
