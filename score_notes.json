@@ -4683,5 +4683,15 @@
   "fit": "Relevant industrial/operations domain expertise.",
   "gap": "Requires senior experience and domain specialization.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://careers.justeattakeaway.com/global/en/job/R_052986/Senior-Product-Manager-Partner-Algorithms": {
+  "fit": "MBA, analytical, some tech exposure",
+  "gap": "Lacks PM experience, senior seniority",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499680999": {
+  "fit": "Matches energy/industrial domain and operations experience.",
+  "gap": "Lack of full-time PM track record.",
+  "by": "gemini-3.1-flash-lite"
  }
 }

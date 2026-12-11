@@ -264,50 +264,6 @@
     "notes": "Dept: Data. Via Greenhouse board."
   },
   {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Lead \u2013 Customer Content & Engagement | GJA 19",
-    "location": "ACT (Amsterdam - Acanthus)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/ACT-Amsterdam---Acanthus/Product-Lead---Customer-Content---Engagement---GJA-19_REQ-10124991-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Product Domain Lead Payments",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/Product-Domain-Lead-Payments_REQ-10124608",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "Senior Product Manager ING Wonen",
-    "location": "HBP (Amsterdam - Haarlerbergpark)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/HBP-Amsterdam---Haarlerbergpark/Senior-Product-Manager-ING-Wonen_REQ-10124287-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
-    "company": "ING Bank N.V.",
-    "job_title": "BMG Head of Commercial Product Management",
-    "location": "BMG (Amsterdam - Mendes Gans 1)",
-    "careers_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN",
-    "job_url": "https://ing.wd3.myworkdayjobs.com/ICSNLDGEN/job/BMG-Amsterdam---Mendes-Gans-1/BMG-Head-of-Commercial-Product-Management_REQ-10124205-1",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
-  },
-  {
     "company": "BCG Amsterdam",
     "job_title": "Product Management",
     "location": "Netherlands",
@@ -462,6 +418,18 @@
     "date_posted": "2026-11-06",
     "description": "Jobs at bol - Working at bol Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login ENG Nederlands English Jobs Explore bol Product Tech Commerce Data & Analytics Logistics Platform Marketing People& FinTech Finance & Business Support About bol ESG Our culture Diversity & inclusion What you get in return Application process Moving to NL Life at Stories Early Careers Women in Tech Login Nederlands English Whatever you're looking for find it at bol Building the future of retail together For example: | Filters 60 jobs found Commerce Commercial Expertise Campaign Specialist Advertising \u2013 International Bachelor / Master 3.700-4.450 Utrecht 1-4 year Helping international brands accelerate their advertising growth on our platform Commerce Intern Stagiair Customer & Partner Insights Bachelor / Master 550 Utrecht Student De stem van onze klanten en partners Product User Experience Senior Product Designer \u2013 Agentic Shopping Bachelor / Master 6.200-7.600 Utrecht 7-10 year Hoe zetten we AI in om winkelen bij bol \u00e9cht nuttig en vertrouwd te laten voelen? Marketing Marketing Media Manager Bachelor / Master 5.000-6.000 Utrecht 7-10 year Bouw met slimme mediakeuzes aan een sterker bol-merk Data & Analytics Data Analysis Marketing Intelligence Analyst Bachelor / Master 4.300-5.100 Utrecht 4-7 year Help jij ons om miljoenen klanten relevanter te bereiken en onze owned channels naar een hoger niveau te tillen? Can't find the perfect job yet? Our jobalert lets you know when there is a fitting match for you. Sign-up People& Leadership Manager Fraud Detection & Investigations Bachelor / Master 6.200-7.600 Utrecht 7-10 year Bouwen aan een veilige en betrouwbare handelsomgeving voor miljoenen klanten en partners van bol People& Intern Stage Facility Management - Workplace Operations Bachelor 550 Utrecht Student Breng verspreide informatie samen en bouw mee aan de basis van onze facilitaire dienstverlening. Product User Experience Senior Product Designer - Marketing & Advertising Audiences Bachelor / Master 6.200-7.600 Utrecht 4-10 year Helping advertisers reach the right audience to maximise campaign impact while creating a relevant experience for our consumers Product Product Management Product Manager - Purchase Execution Bachelor / Master 4.800-5.600 Utrecht 4-7 year How do we ensure millions of products are in stock and ready to ship? Finance & Business Support Subject Matter Expertise Recruitment Co\u00f6rdinator Customer & Partner Service Bachelor / Master 3.370-4.200 Utrecht 1-4 year Samen bouwen aan een recruitmentproces dat net zo sterk is als onze service 1 2 3 \u2026 6 FAQ Contact Privacy Cookies \u00a9 1999 - 2026",
     "notes": "Dept: Product. Via Greenhouse board."
+  },
+  {
+    "company": "Just Eat Takeaway.com",
+    "job_title": "Senior Product Manager - Partner Algorithms",
+    "location": "Netherlands",
+    "careers_url": "https://careers.justeattakeaway.com/global/en/the-netherlands",
+    "job_url": "https://careers.justeattakeaway.com/global/en/job/R_052986/Senior-Product-Manager-Partner-Algorithms",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "description": "",
+    "notes": "Via DOM link heuristic (Playwright)."
   },
   {
     "company": "Picnic Technologies B.V.",
