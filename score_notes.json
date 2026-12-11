@@ -4748,5 +4748,15 @@
   "fit": "Automotive domain aligns with TomTom experience",
   "gap": "No description; potential physical product or Dutch requirement",
   "by": "gemini-3.5-flash"
+ },
+ "https://www.linkedin.com/jobs/view/4500672453": {
+  "fit": "technical program, domain relevance",
+  "gap": "lacks full product PM experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500117448": {
+  "fit": "Location matches in Amsterdam",
+  "gap": "Pharma role, not tech product management",
+  "by": "gemini-3.5-flash"
  }
 }
