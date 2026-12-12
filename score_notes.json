@@ -4993,5 +4993,15 @@
   "fit": "Analytical, transformation experience",
   "gap": "Lacks dedicated BA background",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500863309": {
+  "fit": "Analytical product ops fit",
+  "gap": "Limited CRO experience",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4500122401": {
+  "fit": "Operational experience and engineering background",
+  "gap": "Not a tech product management role",
+  "by": "gemini-3.1-flash-lite"
  }
 }
