@@ -4953,5 +4953,20 @@
   "fit": "Strong operational background suits platform product management.",
   "gap": "Requires deeper technical infrastructure/DevOps domain knowledge.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501552800": {
+  "fit": "MBA, analytical, domain relevance",
+  "gap": "Unclear role expectations",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501389099": {
+  "fit": "Aligned with technical problem solving environment",
+  "gap": "Requires engineering expertise she does not possess",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4498252878": {
+  "fit": "Tech-forward company in relevant geography.",
+  "gap": "Requires engineering/ML coding skills she lacks.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
