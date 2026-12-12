@@ -5013,5 +5013,15 @@
   "fit": "Matches tech sector and high-level analytical focus.",
   "gap": "Requires engineering/coding skills and senior-level seniority.",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500551147": {
+  "fit": "None, outside her career stage.",
+  "gap": "Extreme seniority mismatch; lacks executive experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4500552470": {
+  "fit": "Product Owner role in South Holland",
+  "gap": "Dutch title suggests fluent Dutch required",
+  "by": "gemini-3.5-flash"
  }
 }
