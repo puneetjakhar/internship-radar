@@ -4983,5 +4983,15 @@
   "fit": "MBA, analytical, relevant domain",
   "gap": "No Dutch, limited PM experience",
   "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4501552136": {
+  "fit": "Relevant product delivery/operations skills.",
+  "gap": "Requires more proven product management experience.",
+  "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4501520784": {
+  "fit": "Analytical, transformation experience",
+  "gap": "Lacks dedicated BA background",
+  "by": "groq gpt-oss-120b"
  }
 }
