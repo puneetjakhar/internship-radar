@@ -444,16 +444,16 @@
     "notes": "Via Picnic RSC slug extraction."
   },
   {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Transaction Banking, Global Payments Product Manager, Associate\nNew York\u00b7United States\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/169661",
+    "company": "Netlight",
+    "job_title": "Sales & Growth Manager",
+    "location": "Amsterdam",
+    "careers_url": "https://jobs.lever.co/netlight",
+    "job_url": "https://jobs.lever.co/netlight/f54dd1cb-a2b3-441b-a269-a675fd77d4e2",
     "visa_support": null,
     "relocation_support": null,
     "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
+    "description": "Role You will have the chance to be one of the most important people in a significant moment. Netlight is the company name that you might have not heard about yet, but we are on the path to being one of the most prominent companies in, not only the Netherlands but even Europe. This office is our tenth organically grown office and we are on-site in Amsterdam with some significant clients in our backpack. You will be one of our first local business developers who will be responsible for building and establishing Netlight in Amsterdam. You will be a part of building one of the most successful IT consultancy companies in Europe, with hundreds of tech companies as clients. You won\u2019t simply fill roles; you\u2019ll build the company. Your main responsibility will be around sales, engagement management and business development. The role involves: Finding and establishing new clients and engagements Manoeuvring existing client engagements Collaborating closely with consultants at Netlight to find a great match between Netlighters and client engagements To fit into this role you will probably be a person who is driven by building relationships, exploring the tech market, helping people unleash their potential and shaping Netlight. Minimum Requirements Master's degree or equivalent. Young professional / Recently graduated (approx. 0-2 years of experience) Verbal and written fluency in Dutch and in English Requirements Passion for entrepreneurship, sales, business development and IT Relevant experience, for example within entrepreneurship, sales, business development, start-ups, networking, or similar Passion for people, entrepreneurship, project management, sales and the tech community A good communicator, naturally building trust and connection Self-driven with an entrepreneur mindset, yet networking, having a strong inner drive with a great ability to cooperate Structured yet adaptive, taking responsibility for a dynamic learning environment. What we offer The possibility to be a core part of one of the most successful IT-consultancy companies in the industry - and contribute to the continued growth of our thriving Amsterdam office. Professional development and long-term career progression through knowledge sharing, mentorship, feedback, coaching, and external training. Modern and centrally located office at Herengracht 282. A culture centred around community, collaboration, and continuous learning, complemented by social and competence-building events. Everything you need to do your magic (computer, phone, mobile subscription) Transportation and health benefit Unique company structure with flat hierarchies and transparent salary model. Competitive compensation: Fixed starting salary of \u20ac4,300/month with strong progression (no commissions) About us Netlight is an international digital consulting firm, helping leading companies to succeed in the digital landscape, from advice to implementation. Our service contains the collective intelligence of more than 2200 ",
+    "notes": "Via Lever API."
   },
   {
     "company": "Tebi B.V.",
@@ -528,18 +528,6 @@
     "notes": "Via DOM link heuristic (Playwright)."
   },
   {
-    "company": "Vinted Netherlands B.V.",
-    "job_title": "Senior Technical Program Manager, 10x Scale Infrastructure Program",
-    "location": "Amsterdam",
-    "careers_url": "https://careers.vinted.com/jobs?department=Engineering&location=Amsterdam",
-    "job_url": "https://careers.vinted.com/jobs/5027453101?gh_jid=5027453101",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "Brief info about Vinted&nbsp; Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third. The Vinted Group is made up of three business units that support this mission: Vinted Marketplace is Europe\u2019s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life. Vinted Go enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces. Vinted Pay is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members. Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp; Information about the position&nbsp; Vinted's business has grown roughly 50% a year, and our infrastructure has to be ready for 10x today's transaction volume by 2030. It means modernizing how we build, provision, and run infrastructure, with automation and self-service replacing tickets and manual work. We need a Sr. TPM to own the program that makes it happen. The 10x Scale program starts in Foundations, the domain that runs Vinted's data centers, compute, traffic routing, and cloud. It spans hardware and network provisioning, Kubernetes lifecycle automation, hybrid on-prem and cloud clusters, persistent workloads on Kubernetes, network capacity across data centers, and workload rightsizing. Scope is expanding: reaching 10x also depends on Platform, Security, and the product domains whose services run on this infrastructure. You'll be the person who connects all of it. If you want a multi-year program with real technical depth, hard numbers, and visibility at engineering leadership level, this is the role. In this position, you\u2019ll&nbsp; Own the Infrastructure for 10x scale program end to end: turn the target state into a multi-year roadmap with milestones, owners, and outcome metrics, and keep it current as the business and architecture evolve Run a portfolio of 15+ initiatives across compute, data center, network, cloud and other teams, managing the dependencies between them Grow the program beyond Foundations: bring Platform, Security, and product domains into scope, agree what each must deliver, and make those commitments visible in th",
-    "notes": "Via __NEXT_DATA__ (Playwright)."
-  },
-  {
     "company": "Flexport Group B.V.",
     "job_title": "Senior Product Manager",
     "location": "Amsterdam, Netherlands",
@@ -586,6 +574,39 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
+  },
+  {
+    "company": "Zendesk Netherlands B.V.",
+    "job_title": "Senior Sales Product Specialist",
+    "location": "7 Locations",
+    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+    "job_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Rockwell Automation B.V.",
+    "job_title": "Business Operations Program Manager - IPP",
+    "location": "3 Locations",
+    "careers_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
+    "job_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Katowice-Poland/Business-Operations-Program-Manager---IPP_R26-8103",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
+  },
+  {
+    "company": "Rockwell Automation B.V.",
+    "job_title": "Product Manager",
+    "location": "7 Locations",
+    "careers_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
+    "job_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Flemish-Region-Belgium/Product-Manager_R26-7902",
+    "visa_support": null,
+    "relocation_support": null,
+    "date_posted": null,
+    "notes": "Via Workday API."
   },
   {
     "company": "HelloFresh Netherlands B.V.",
