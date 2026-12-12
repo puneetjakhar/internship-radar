@@ -444,18 +444,6 @@
     "notes": "Via Picnic RSC slug extraction."
   },
   {
-    "company": "Goldman Sachs Bank Europe SE, Amsterdam Branch",
-    "job_title": "Transaction Banking, Global Payments Product Manager, Associate\nNew York\u00b7United States\n\u00b7Associate",
-    "location": "Netherlands",
-    "careers_url": "https://higher.gs.com/roles",
-    "job_url": "https://higher.gs.com/roles/169661",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "description": "",
-    "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
     "company": "Netlight",
     "job_title": "Sales & Growth Manager",
     "location": "Amsterdam",
@@ -598,17 +586,6 @@
     "date_posted": null,
     "description": "",
     "notes": "Via DOM link heuristic (Playwright)."
-  },
-  {
-    "company": "Zendesk Netherlands B.V.",
-    "job_title": "Senior Sales Product Specialist",
-    "location": "7 Locations",
-    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
-    "job_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Senior-Sales-Product-Specialist_R35901",
-    "visa_support": null,
-    "relocation_support": null,
-    "date_posted": null,
-    "notes": "Via Workday API."
   },
   {
     "company": "HelloFresh Netherlands B.V.",

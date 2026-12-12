@@ -5003,5 +5003,15 @@
   "fit": "Operational experience and engineering background",
   "gap": "Not a tech product management role",
   "by": "gemini-3.1-flash-lite"
+ },
+ "https://www.linkedin.com/jobs/view/4499540213": {
+  "fit": "strong analytical background",
+  "gap": "no product experience, food domain",
+  "by": "groq gpt-oss-120b"
+ },
+ "https://www.linkedin.com/jobs/view/4499797935": {
+  "fit": "Matches tech sector and high-level analytical focus.",
+  "gap": "Requires engineering/coding skills and senior-level seniority.",
+  "by": "gemini-3.1-flash-lite"
  }
 }
